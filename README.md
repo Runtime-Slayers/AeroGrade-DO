@@ -1,9 +1,6 @@
 # AeroGrade-DO
 
-[![PyPI version](https://img.shields.io/badge/PyPI-pending%20first%20release-lightgrey)](https://pypi.org/project/aerograde-do/)
-[![CI](https://github.com/Runtime-Slayers/AeroGrade-DO/actions/workflows/ci.yml/badge.svg)](https://github.com/Runtime-Slayers/AeroGrade-DO/actions/workflows/ci.yml)
-[![OpenSSF Scorecard](https://img.shields.io/badge/OpenSSF%20Scorecard-pending-lightgrey)](https://securityscorecards.dev/viewer/?uri=github.com/Runtime-Slayers/AeroGrade-DO)
-[![OpenSSF Best Practices](https://img.shields.io/badge/OpenSSF%20Best%20Practices-pending-lightgrey)](https://www.bestpractices.dev/en)
+
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Standards: NREL 5-MW / ASME V&V 20](https://img.shields.io/badge/ref-NREL%205--MW%20%7C%20ASME%20V%26V%2020-0ea5e9)](configs/reference_benchmarks.yaml)
