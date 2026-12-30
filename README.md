@@ -1,6 +1,33 @@
 # AeroGrade-DO
 
+## Tech Stack & Tags
 
+**Languages & Formats**
+[![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![YAML](https://img.shields.io/badge/YAML-Configs-CB171E?logo=yaml&logoColor=white)](configs/)
+[![JSON](https://img.shields.io/badge/JSON-Artifacts-000000?logo=json&logoColor=white)](artifacts/)
+[![Markdown](https://img.shields.io/badge/Markdown-Docs-000000?logo=markdown&logoColor=white)](docs/)
+[![SVG](https://img.shields.io/badge/SVG-Architecture-FFB13B?logo=svg&logoColor=black)](assets/)
+
+**Core Libraries & Simulation Software**
+[![NumPy](https://img.shields.io/badge/NumPy-Scientific%20Computing-013243?logo=numpy&logoColor=white)](https://numpy.org/)
+[![SciPy](https://img.shields.io/badge/SciPy-Linear%20Algebra-8CAAE6?logo=scipy&logoColor=white)](https://scipy.org/)
+[![CalculiX 2.24](https://img.shields.io/badge/CalculiX-ccx%202.24-2E8B57)](https://www.calculix.de/)
+[![Kaggle](https://img.shields.io/badge/Kaggle-Compute%20Jobs-20BEFF?logo=kaggle&logoColor=white)](kaggle_jobs/)
+
+**DevOps, Containers & Security Tooling**
+[![Docker](https://img.shields.io/badge/Docker-Non--Root%20Container-2496ED?logo=docker&logoColor=white)](Dockerfile)
+[![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-SHA--Pinned%20CI-2088FF?logo=githubactions&logoColor=white)](.github/workflows/)
+[![Ruff](https://img.shields.io/badge/Ruff-Linter-D7FF64?logo=ruff&logoColor=black)](https://docs.astral.sh/ruff/)
+[![Bandit](https://img.shields.io/badge/Bandit-Security%20Audit-yellow)](https://bandit.readthedocs.io/)
+[![Semgrep](https://img.shields.io/badge/Semgrep-SAST-00C7B7?logo=semgrep&logoColor=white)](https://semgrep.dev/)
+[![pip-audit](https://img.shields.io/badge/pip--audit-Supply%20Chain-orange)](https://pypi.org/project/pip-audit/)
+[![Hypothesis](https://img.shields.io/badge/Hypothesis-Fuzz%20Testing-4B8BBE)](https://hypothesis.readthedocs.io/)
+
+**Standards & Reference Models**
+[![NREL 5-MW](https://img.shields.io/badge/NREL-5--MW%20Baseline-0ea5e9)](configs/reference_benchmarks.yaml)
+[![ASME V&V 20](https://img.shields.io/badge/ASME-V%26V%2020-0ea5e9)](configs/reference_benchmarks.yaml)
+[![IEC Loads](https://img.shields.io/badge/IEC-Load%20Cases-0ea5e9)](configs/loads_iec.yaml)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Standards: NREL 5-MW / ASME V&V 20](https://img.shields.io/badge/ref-NREL%205--MW%20%7C%20ASME%20V%26V%2020-0ea5e9)](configs/reference_benchmarks.yaml)
@@ -185,3 +212,5 @@ AeroGrade-DO/
 ## Scope & Safety Disclaimer
 
 AeroGrade-DO is a software-based academic computational study. It does **not** perform physical static blade testing, commercial IEC/DNV type certification, full 3D unsteady CFD, or 20-year multi-bin fatigue rainflow certification (60 s ASTM E1049 1-Hz DEL is used strictly as a comparative ranking metric). External GPL/LGPL solvers (`ccx`, `gmsh`, `openfast`) are isolated behind subprocess boundaries ([`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)).
+
+**Tags:** `python` `numpy` `scipy` `calculix` `docker` `github-actions` `ruff` `bandit` `semgrep` `pip-audit` `hypothesis` `kaggle` `yaml` `json` `svg` `markdown` `nrel-5mw` `asme-vv20` `iec-loads` `wind-turbine` `aeroelasticity` `conformal-prediction`
