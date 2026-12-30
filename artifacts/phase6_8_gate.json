@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "project": "AeroGrade-DO",
+  "phases": "6-8",
+  "status": "PASS",
+  "baseline_pdf_intact": true,
+  "fsi_converged": true,
+  "fsi_iterations": 10,
+  "j_reduction_pct": 33.86,
+  "conformal_source": "kaggle_gpu_dual_operator",
+  "conformal_ess": 8.0,
+  "knee_mass_kg": 11678.41,
+  "knee_mass_reduction_pct": 34.64,
+  "independent_ccx_safe": true,
+  "independent_ccx_tip_m": 2.489081,
+  "independent_ccx_tsai_wu": 0.792053,
+  "offline_showcase_html": "app/cad_showcase.html",
+  "latex_macros_tex": "paper/generated_metrics.tex",
+  "kaggle_outputs_merged": true
+}

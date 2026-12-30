@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "project": "AeroGrade-DO",
+  "title": "Physics-Factored Dual-Operator Surrogate Modeling and Conformal-Certified Aeroelastic Co-Design of Manufacturable Variable-Density Wind Turbine Blades",
+  "organization": "Runtime-Slayers",
+  "reference_blade": "NREL 5-MW (61.5 m, Jonkman et al., 2009, NREL/TP-500-38060)",
+  "working_directory": "/Users/saranboddu/Desktop/Amrita/Extra/Turbine_Based_Projects",
+  "execution_constraints": {
+    "stop_after_phase": 0,
+    "github_push_allowed": true,
+    "kaggle_remote_push_allowed": true,
+    "kaggle_execution_mode": "offline_gpu_t4x2_no_polling",
+    "script_packaging": "consolidated_optimized_single_file_per_workflow",
+    "strict_si_units": true,
+    "no_fabricated_results": true,
+    "license_isolation_subprocess": [
+      "ccx",
+      "gmsh",
+      "SONATA"
+    ]
+  },
+  "addendum_coverage": {
+    "A_standards_dlc_safety": "configs/loads_iec.yaml, configs/safety_factors.yaml (Phase 0 -> 2, 3, 8)",
+    "B_6x6_cross_section_campbell_flutter": "src/section/cross_section_check.py, src/fem/campbell_flutter.py (Phase 2, 6)",
+    "C_closed_loop_rosco_gust": "src/aero/rosco_bridge.py, src/aero/gust_drivetrain.py (Phase 2, 6)",
+    "D_astm_e1049_rainflow_del": "src/fatigue/del_rainflow.py, configs/materials_fatigue.yaml (Phase 0, 2, 6)",
+    "E_dfm_parasitic_mass_bondline": "configs/materials_dfm.yaml, src/fem/hybrid_interface.py (Phase 0, 1, 2, 3)",
+    "F_lca_carbon_cost_recyclability": "configs/lca_factors.yaml, src/lca/embodied_carbon.py (Phase 0, 7, 8)",
+    "G_asme_vv20_gci_sobol_stats_ood": "src/vv/gci_analysis.py, src/uq/sobol_sensitivity.py, src/vv/stat_tests.py (Phase 1, 5, 8)",
+    "H_conformal_sharpness_shift_ess": "src/uq/conformal.py, configs/conformal_opt.yaml (Phase 0, 7)",
+    "I_governance_licensing_ci_onnx": "THIRD_PARTY_NOTICES.md, src/utils/schemas.py, docs/DATASET_CARD.md, docs/MODEL_CARD.md, ONNX SLA <5 ms (Phase 0, 5, 8)",
+    "J_gallery_animations_latex_macros": "src/viz/generate_gallery.py, scripts/generate_latex_macros.py, paper/ (Phase 8)"
+  },
+  "phases": {
+    "research_audit": {
+      "status": "completed",
+      "deliverables": [
+        "docs/STATE_OF_THE_ART_SYNTHESIS.md",
+        "docs/LITERATURE_MATRIX.md",
+        "docs/FOCUS_AND_NOVELTY_BOUNDARIES.md",
+        "configs/reference_benchmarks.yaml"
+      ]
+    },
+    "phase_0": {
+      "status": "completed",
+      "gate_file": "artifacts/phase0_gate.json",
+      "notes": "Scaffold, env manifest, 46 checksummed refs, dataset audit, configs & tests verified; stopped before Phase 1."
+    },
+    "phase_1": {
+      "status": "PASS",
+      "scope": "CAD-01..06 (build123d), Gmsh conformal mesh, ASME V&V 20 GCI 3-grid study",
+      "gate_file": "artifacts/phase1_gate.json"
+    },
+    "phase_2": {
+      "status": "PASS",
+      "scope": "BEM/OpenFAST bridge, CalculiX runner, Tsai-Wu/buckling/modal, 6x6 section, Campbell, hybrid interface, ASTM E1049 DEL",
+      "gate_file": "artifacts/phase2_gate.json"
+    },
+    "phase_3": {
+      "status": "PASS",
+      "scope": "5-zone variable-density LHS/Sobol DOE (L1-L3 train/cal, L4 held-out, L5 parked), hash-keyed cache",
+      "gate_file": "artifacts/phase3_gate.json"
+    },
+    "phase_4": {
+      "status": "PASS",
+      "scope": "Matched-budget black-box baselines (Ridge, RF, XGBoost, MLP) & L4 falsification"
+    },
+    "phase_5": {
+      "status": "PASS",
+      "scope": "Dual-Operator Cholesky surrogate (K_r, M_r), POD diagnostics, Kaggle T4 x2 offline pack, ONNX latency SLA"
+    },
+    "phase_6": {
+      "status": "PASS",
+      "scope": "Two-way FSI fixed-point loop, centrifugal stiffening, ROSCO/PI closed-loop 60 s gust co-design"
+    },
+    "phase_7": {
+      "status": "PASS",
+      "scope": "Conformal UQ (alpha=0.10) + shift ESS, active sampling, pymoo NSGA-II Pareto + LCA, Constraint-Switching Phase Map"
+    },
+    "phase_8": {
+      "status": "PASS",
+      "scope": "Independent CalculiX audit, ablations, gallery/animations, LaTeX macros, cards, CI/FAIR release"
+    }
+  },
+  "baseline_pdf_sha256": "2db914813916831e198d431cf33fbbb881e7b1b03849ba4146fcf88515fb6a9e"
+}

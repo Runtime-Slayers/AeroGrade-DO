@@ -1,0 +1,73 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aerograde-do"
+version = "0.1.0"
+description = "Physics-Factored Dual-Operator Surrogate Modeling and Conformal-Certified Aeroelastic Co-Design of Manufacturable Variable-Density Wind Turbine Blades"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [
+    { name = "Runtime-Slayers / AeroGrade-DO Research Team" }
+]
+keywords = [
+    "wind-turbine",
+    "aeroelasticity",
+    "operator-learning",
+    "conformal-prediction",
+    "composite-blades",
+    "mdao",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "pandas>=2.1",
+    "pyyaml>=6.0",
+    "jsonschema>=4.19",
+    "pydantic>=2.5",
+]
+
+[project.scripts]
+aerograde-do = "aerograde_do.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Runtime-Slayers/AeroGrade-DO"
+Repository = "https://github.com/Runtime-Slayers/AeroGrade-DO"
+Issues = "https://github.com/Runtime-Slayers/AeroGrade-DO/issues"
+
+[project.optional-dependencies]
+cad = ["build123d", "gmsh", "meshio", "pyvista", "trimesh"]
+ml = ["torch", "scikit-learn", "xgboost", "lightgbm", "optuna", "pymoo", "mapie"]
+app = ["streamlit", "matplotlib", "plotly"]
+data = ["huggingface_hub", "kaggle", "pypdf", "pymupdf"]
+bench = ["pytest", "hypothesis"]
+dev = ["pytest", "pytest-cov", "hypothesis", "ruff", "bandit", "pip-audit", "semgrep", "build"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["aerograde_do*", "src*"]
+
+[tool.setuptools.package-data]
+aerograde_do = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra -q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["S", "B", "E", "F", "I", "W"]
+ignore = ["E501"]

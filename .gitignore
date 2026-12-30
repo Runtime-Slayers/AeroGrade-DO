@@ -1,0 +1,31 @@
+# Secrets & credentials
+.env
+*.pem
+*.key
+kaggle.json
+.kaggle/
+
+# Python, build & environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+.venvs/
+dist/
+build/
+
+# Large generated / binary artifacts (keep gate JSONs, figures, manifests & docs tracked)
+artifacts/meshes/*.msh
+artifacts/meshes/*.inp
+artifacts/meshes/*.frd
+artifacts/cad/*.step
+artifacts/cad/*.brep
+artifacts/cad/*.stl
+artifacts/models/*.pt
+artifacts/models/*.onnx
+artifacts/logs/*.log
+
+# OS noise
+.DS_Store

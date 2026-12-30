@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "project": "AeroGrade-DO",
+  "phase": "phase_3",
+  "status": "PASS",
+  "baseline_pdf_intact": true,
+  "train_cal_l1_l3_runs": 72,
+  "holdout_l4_runs": 10,
+  "sanity_l5_runs": 1,
+  "max_eq_err_y_pct": 0.30832,
+  "strict_l4_disjoint": true,
+  "nan_or_inf_count": 0,
+  "kaggle_bundle_ready": true,
+  "kaggle_remote_pushed": false,
+  "phase_4_5_local_smoke_only": true
+}

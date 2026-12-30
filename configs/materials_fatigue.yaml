@@ -1,0 +1,39 @@
+# AeroGrade-DO — Short-Term Fatigue / ASTM E1049 Rainflow & DEL Config
+# Scope disclaimer: 60 s short-term 1-Hz DEL is a comparative ranking metric ONLY,
+# NOT a full 20-year IEC multi-bin lifetime fatigue certification.
+
+schema_version: "1.0"
+unit_system: "SI (m, kg, s, N, Pa, rad)"
+
+rainflow:
+  standard: "ASTM E1049-85(2017)"
+  algorithm: "four_point_three_point"
+  equivalent_frequency_Hz: 1.0
+  window_duration_s: 60.0
+  channels:
+    - "RootMyb1_flapwise_Nm"
+    - "RootMxb1_edgewise_Nm"
+  include_gravity_cycle_rpm: 12.1
+
+wohler_sn_exponents:
+  e_glass_ud_elt5500:
+    exponent_m: 10.0
+    reference_stress_C_Pa: 1000.0e6
+    source: "SAND2013-2569 Table 24 (GL 5.5.4.(13) epoxy-laminate ref)"
+    status: "verified"
+  e_glass_triax_snl:
+    exponent_m: 10.0
+    reference_stress_C_Pa: 700.0e6
+    source: "SAND2013-2569 Table 24"
+    status: "verified"
+  carbon_ud_newport_nb307:
+    exponent_m: 14.0
+    reference_stress_C_Pa: 1546.0e6
+    source: "SAND2013-2569 Table 24 (GL 5.5.5.(6) carbon/epoxy ref)"
+    status: "verified"
+  hybrid_effective_note: "Interpolated conservatively between GFRP (m=10) and CFRP (m=14) as provisional ranking rule; verify via laminate coupon testing"
+
+goodman_cld_sensitivity:
+  enabled: true
+  mean_stress_correction: "linear_goodman_screening"
+  status: "provisional_literature_range"

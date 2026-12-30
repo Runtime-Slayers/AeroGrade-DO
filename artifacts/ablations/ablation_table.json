@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "configs": [
+    {
+      "id": "A0",
+      "name": "Baseline Uniform E-Glass",
+      "mass_kg": 17868.51,
+      "zero_load_err_m": 0.0,
+      "fsi": "frozen",
+      "uq": "deterministic"
+    },
+    {
+      "id": "A1",
+      "name": "Black-Box RF/XGB (Frozen Load)",
+      "l4_rf_r2": -21.59381,
+      "l4_xgb_r2": -43.44931,
+      "zero_load_err_m": 1.08099,
+      "fsi": "frozen",
+      "uq": "none"
+    },
+    {
+      "id": "A2",
+      "name": "Dual-Operator (K_r, M_r) Uncertified",
+      "zero_load_err_m": 0.0,
+      "symmetry_err": 0.0,
+      "p95_latency_ms": 0.96,
+      "fsi": "coupled_2way",
+      "uq": "none"
+    },
+    {
+      "id": "A3",
+      "name": "AeroGrade-DO Full (VD + FSI + Conformal)",
+      "mass_kg": 11678.41,
+      "mass_reduction_pct": 34.64,
+      "ccx_verified_tip_m": 2.489081,
+      "ccx_verified_tsai_wu": 0.792053,
+      "ccx_verified_freq1_Hz": 0.65951,
+      "conformal_l4_cov": 1.0,
+      "gust_j_reduction_pct": 33.86,
+      "truth_safe": true
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+# AeroGrade-DO — Embodied Carbon (LCA), Cost & Recyclability Config
+# Primary verified cradle-to-gate factors from Farazmandnia & Ilinca (2025),
+# Materials 18(16), 3762 (Granta Selector 2025, Table 5 & Table 6).
+
+schema_version: "1.0"
+currency: "USD"
+standards_context: "IEC TS 61400-28-2:2026 (decommissioning & preparation for recycling)"
+
+materials_cradle_to_gate:
+  carbon_fiber:
+    embodied_energy_MJ_kg: { min: 286.0, nominal: 959.0, max: 1100.0 }
+    co2e_kg_kg: { min: 20.0, nominal: 68.1, max: 78.0 }
+    water_L_kg: 7.4
+    cost_USD_kg: { min: 20.0, nominal: 35.0, max: 55.0 }
+    source: "Materials 2025, 18(16), 3762 Tables 4-5 (EE range & Granta nominal); cost range provisional (~20-30x E-glass)"
+    status: "verified" # EE/CO2 nominal verified; cost provisional
+  e_glass_fiber:
+    embodied_energy_MJ_kg: { min: 13.0, nominal: 32.5, max: 34.0 }
+    co2e_kg_kg: { min: 1.5, nominal: 2.54, max: 3.0 }
+    water_L_kg: 94.5
+    cost_USD_kg: { min: 1.0, nominal: 1.5, max: 2.5 }
+    source: "Materials 2025, 18(16), 3762 Tables 4-5; cost provisional"
+    status: "verified"
+  s_glass_fiber:
+    embodied_energy_MJ_kg: { min: 51.1, nominal: 52.7, max: 56.3 }
+    co2e_kg_kg: { min: 3.0, nominal: 3.36, max: 3.8 }
+    water_L_kg: 296.0
+    cost_USD_kg: { min: 4.0, nominal: 6.0, max: 9.0 }
+    source: "Materials 2025, 18(16), 3762 Tables 4-5; cost provisional"
+    status: "verified"
+  epoxy_resin:
+    embodied_energy_MJ_kg: { min: 110.0, nominal: 132.0, max: 155.0 }
+    co2e_kg_kg: { min: 5.5, nominal: 6.5, max: 7.8 }
+    water_L_kg: 28.0
+    cost_USD_kg: { min: 3.5, nominal: 5.0, max: 7.0 }
+    source: "Materials 2025, 18(16), 3762 Table 5; cost provisional"
+    status: "verified"
+  polyester_resin:
+    embodied_energy_MJ_kg: { min: 65.0, nominal: 79.2, max: 95.0 }
+    co2e_kg_kg: { min: 2.1, nominal: 2.6, max: 3.2 }
+    water_L_kg: 238.0
+    cost_USD_kg: { min: 2.0, nominal: 3.0, max: 4.0 }
+    source: "Materials 2025, 18(16), 3762 Table 5; cost provisional"
+    status: "verified"
+  pvc_foam_core:
+    embodied_energy_MJ_kg: { min: 70.0, nominal: 80.6, max: 95.0 }
+    co2e_kg_kg: { min: 4.5, nominal: 5.2, max: 6.2 }
+    water_L_kg: 455.0
+    cost_USD_kg: { min: 5.0, nominal: 8.5, max: 14.0 }
+    source: "Materials 2025, 18(16), 3762 Table 5; cost provisional"
+    status: "verified"
+  balsa_core:
+    embodied_energy_MJ_kg: { min: 10.0, nominal: 12.3, max: 16.0 }
+    co2e_kg_kg: { min: 0.4, nominal: 0.6, max: 0.9 }
+    water_L_kg: 687.0
+    cost_USD_kg: { min: 2.5, nominal: 4.0, max: 6.0 }
+    source: "Materials 2025, 18(16), 3762 Table 5; cost provisional"
+    status: "verified"
+  steel_root_hardware:
+    embodied_energy_MJ_kg: { min: 25.0, nominal: 32.3, max: 40.0 }
+    co2e_kg_kg: { min: 1.8, nominal: 2.4, max: 3.0 }
+    water_L_kg: 52.1
+    cost_USD_kg: { min: 1.5, nominal: 2.5, max: 4.0 }
+    source: "Materials 2025, 18(16), 3762 Table 5; cost provisional"
+    status: "verified"
+  paint_and_adhesives:
+    embodied_energy_MJ_kg: { min: 75.0, nominal: 89.4, max: 105.0 }
+    co2e_kg_kg: { min: 4.2, nominal: 5.2, max: 6.2 }
+    water_L_kg: 295.0
+    cost_USD_kg: { min: 5.0, nominal: 8.0, max: 12.0 }
+    source: "Materials 2025, 18(16), 3762 Table 5; cost provisional"
+    status: "verified"
+  elium_thermoplastic_resin:
+    embodied_energy_MJ_kg: null
+    co2e_kg_kg: null
+    cost_USD_kg: null
+    density_kg_m3: 1010.0
+    notes: "Density verified from Materials 2025 Table 3 (1.01 g/cm^3); verify cradle-to-gate EE/CO2 from full Table 5/supplier EPD before finalizing counterfactual"
+    source: "Materials 2025, 18(16), 3762 Table 3"
+    status: "provisional_literature_range"
+
+manufacturing_process:
+  vartm_vari:
+    embodied_energy_MJ_kg: { min: 28.8, nominal: 30.25, max: 31.7 }
+    co2e_kg_kg: { min: 1.89, nominal: 1.99, max: 2.09 }
+    source: "Materials 2025, 18(16), 3762 Table 6"
+    status: "verified"
+  prepreg_autoclave:
+    embodied_energy_MJ_kg: { min: 123.0, nominal: 123.0, max: 123.0 }
+    co2e_kg_kg: null
+    source: "Materials 2025, 18(16), 3762 Table 6"
+    status: "verified"
+
+eol_scenarios:
+  - name: "Thermoset Baseline (E-glass/Epoxy)"
+    recyclability_route: "landfill_or_co_processing"
+  - name: "Hybrid TS (E-glass + Carbon/Epoxy)"
+    recyclability_route: "mechanical_grinding_or_pyrolysis_sensitive"
+  - name: "Thermoplastic Recyclable Counterfactual (Elium)"
+    recyclability_route: "solvolysis_or_depolymerization_candidate"
+
+simplified_lcoe_proxy:
+  enabled: true
+  label: "indicative_systems_metric_only"
+  status: "provisional_literature_range"

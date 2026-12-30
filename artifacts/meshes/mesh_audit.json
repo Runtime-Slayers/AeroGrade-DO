@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.0",
+  "all_pass": true,
+  "grids": {
+    "coarse": {
+      "level": "coarse",
+      "num_nodes": 3757,
+      "num_elements": 1937,
+      "orphan_nodes": 0,
+      "connected_components": 1,
+      "negative_jacobians": 0,
+      "sicn": {
+        "min": 0.11309,
+        "p1": 0.18162,
+        "p5": 0.31821,
+        "median": 0.67537,
+        "max": 1.0
+      },
+      "gamma": {
+        "min": 0.12665,
+        "p1": 0.19992,
+        "p5": 0.29753,
+        "median": 0.59808,
+        "max": 1.0
+      },
+      "aspect_ratio": {
+        "min": 1.00184,
+        "p1": 1.01401,
+        "p5": 1.04633,
+        "median": 1.6995,
+        "max": 15.27706
+      },
+      "skewness": {
+        "min": 0.00111,
+        "p1": 0.01336,
+        "p5": 0.04153,
+        "median": 0.44878,
+        "max": 0.93747
+      },
+      "missing_physical_groups": [],
+      "present_physical_groups_count": 20,
+      "audit_pass": true,
+      "min_sicn_target_0_2_met": false
+    },
+    "medium": {
+      "level": "medium",
+      "num_nodes": 7109,
+      "num_elements": 3653,
+      "orphan_nodes": 0,
+      "connected_components": 1,
+      "negative_jacobians": 0,
+      "sicn": {
+        "min": 0.22371,
+        "p1": 0.31643,
+        "p5": 0.45846,
+        "median": 0.8889,
+        "max": 1.0
+      },
+      "gamma": {
+        "min": 0.24382,
+        "p1": 0.28606,
+        "p5": 0.34825,
+        "median": 0.86282,
+        "max": 1.0
+      },
+      "aspect_ratio": {
+        "min": 1.0,
+        "p1": 1.01303,
+        "p5": 1.05905,
+        "median": 1.40713,
+        "max": 7.67449
+      },
+      "skewness": {
+        "min": 0.0,
+        "p1": 0.00989,
+        "p5": 0.04342,
+        "median": 0.25539,
+        "max": 0.87525
+      },
+      "missing_physical_groups": [],
+      "present_physical_groups_count": 20,
+      "audit_pass": true,
+      "min_sicn_target_0_2_met": true
+    },
+    "fine": {
+      "level": "fine",
+      "num_nodes": 15195,
+      "num_elements": 7773,
+      "orphan_nodes": 0,
+      "connected_components": 1,
+      "negative_jacobians": 0,
+      "sicn": {
+        "min": 0.32825,
+        "p1": 0.47699,
+        "p5": 0.59489,
+        "median": 0.93501,
+        "max": 1.0
+      },
+      "gamma": {
+        "min": 0.28411,
+        "p1": 0.34595,
+        "p5": 0.51428,
+        "median": 0.92659,
+        "max": 1.0
+      },
+      "aspect_ratio": {
+        "min": 1.0,
+        "p1": 1.01529,
+        "p5": 1.06942,
+        "median": 1.34316,
+        "max": 5.17738
+      },
+      "skewness": {
+        "min": 0.0,
+        "p1": 0.01239,
+        "p5": 0.04893,
+        "median": 0.23074,
+        "max": 0.8144
+      },
+      "missing_physical_groups": [],
+      "present_physical_groups_count": 20,
+      "audit_pass": true,
+      "min_sicn_target_0_2_met": true
+    }
+  }
+}

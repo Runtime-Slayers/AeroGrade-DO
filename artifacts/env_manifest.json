@@ -1,0 +1,681 @@
+{
+  "schema_version": "1.0",
+  "project": "AeroGrade-DO",
+  "audit_timestamp_utc": "2026-12-29T12:04:22Z",
+  "active_interpreter": "/Users/saranboddu/.venvs/aerograde_do/bin/python",
+  "best_accessible_interpreter": "/Users/saranboddu/miniconda3/bin/python",
+  "host": {
+    "os": "macOS 27.3",
+    "arch": "arm64",
+    "cpu": "Apple M3 (8 logical cores)",
+    "cpu_brand": "Apple M3",
+    "cpu_cores": 8,
+    "ram_bytes": 17179869184,
+    "disk_free_bytes": 196565864448
+  },
+  "python_environments": [
+    {
+      "name": "sys_executable",
+      "path": "/Users/saranboddu/.venvs/aerograde_do/bin/python",
+      "resolved_path": "/opt/homebrew/Cellar/python@3.12/3.12.11/Frameworks/Python.framework/Versions/3.12/bin/python3.12",
+      "exists": true,
+      "accessible": true,
+      "version": "3.12.11",
+      "is_active": true,
+      "error": null
+    },
+    {
+      "name": "which_python3",
+      "path": "/opt/homebrew/bin/python3",
+      "resolved_path": "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/bin/python3.15",
+      "exists": true,
+      "accessible": true,
+      "version": "3.15.2",
+      "is_active": false,
+      "error": null
+    },
+    {
+      "name": "which_python3.12",
+      "path": "/opt/homebrew/bin/python3.12",
+      "resolved_path": "/opt/homebrew/Cellar/python@3.12/3.12.11/Frameworks/Python.framework/Versions/3.12/bin/python3.12",
+      "exists": true,
+      "accessible": true,
+      "version": "3.12.11",
+      "is_active": false,
+      "error": null
+    },
+    {
+      "name": "miniconda_aerograde_do",
+      "path": "/Users/saranboddu/miniconda3/envs/aerograde_do/bin/python",
+      "resolved_path": "/Users/saranboddu/miniconda3/envs/aerograde_do/bin/python",
+      "exists": false,
+      "accessible": false,
+      "version": null,
+      "is_active": false,
+      "error": "FileNotFoundError: [Errno 2] No such file or directory: '/Users/saranboddu/miniconda3/envs/aerograde_do/bin/python'"
+    },
+    {
+      "name": "miniconda_base",
+      "path": "/Users/saranboddu/miniconda3/bin/python",
+      "resolved_path": "/Users/saranboddu/miniconda3/bin/python3.12",
+      "exists": true,
+      "accessible": true,
+      "version": "3.12.2",
+      "is_active": false,
+      "error": null
+    },
+    {
+      "name": "anaconda_base",
+      "path": "/opt/anaconda3/bin/python",
+      "resolved_path": "/opt/anaconda3/bin/python3.12",
+      "exists": true,
+      "accessible": true,
+      "version": "3.12.4",
+      "is_active": false,
+      "error": null
+    },
+    {
+      "name": "system_python3",
+      "path": "/usr/bin/python3",
+      "resolved_path": "/usr/bin/python3",
+      "exists": true,
+      "accessible": true,
+      "version": "3.9.6",
+      "is_active": false,
+      "error": null
+    }
+  ],
+  "conda_environments": {
+    "conda_accessible": true,
+    "envs": [
+      "/Users/saranboddu/miniconda3",
+      "/Users/saranboddu/miniconda3/envs/plasma_sep_env",
+      "/opt/anaconda3",
+      "/opt/anaconda3/envs/phylo_env"
+    ],
+    "aerograde_do_present": false,
+    "error": null
+  },
+  "python_packages": {
+    "build123d": {
+      "available": false,
+      "version": null,
+      "path": null,
+      "location": null,
+      "interpreter": null,
+      "active_env_available": false,
+      "found_in": []
+    },
+    "gmsh": {
+      "available": false,
+      "version": null,
+      "path": null,
+      "location": null,
+      "interpreter": null,
+      "active_env_available": false,
+      "found_in": []
+    },
+    "meshio": {
+      "available": false,
+      "version": null,
+      "path": null,
+      "location": null,
+      "interpreter": null,
+      "active_env_available": false,
+      "found_in": []
+    },
+    "pyvista": {
+      "available": false,
+      "version": null,
+      "path": null,
+      "location": null,
+      "interpreter": null,
+      "active_env_available": false,
+      "found_in": []
+    },
+    "trimesh": {
+      "available": false,
+      "version": null,
+      "path": null,
+      "location": null,
+      "interpreter": null,
+      "active_env_available": false,
+      "found_in": []
+    },
+    "openfast": {
+      "available": false,
+      "version": null,
+      "path": null,
+      "location": null,
+      "interpreter": null,
+      "active_env_available": false,
+      "found_in": []
+    },
+    "SONATA": {
+      "available": false,
+      "version": null,
+      "path": null,
+      "location": null,
+      "interpreter": null,
+      "active_env_available": false,
+      "found_in": []
+    },
+    "ROSCO": {
+      "available": false,
+      "version": null,
+      "path": null,
+      "location": null,
+      "interpreter": null,
+      "active_env_available": false,
+      "found_in": []
+    },
+    "torch": {
+      "available": true,
+      "version": "2.2.2",
+      "path": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/torch/__init__.py",
+      "location": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/torch/__init__.py",
+      "interpreter": "/Users/saranboddu/miniconda3/bin/python",
+      "active_env_available": false,
+      "found_in": [
+        {
+          "interpreter": "/Users/saranboddu/miniconda3/bin/python",
+          "version": "2.2.2",
+          "path": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/torch/__init__.py"
+        }
+      ]
+    },
+    "scikit-learn": {
+      "available": true,
+      "version": "1.9.0",
+      "path": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/sklearn/__init__.py",
+      "location": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/sklearn/__init__.py",
+      "interpreter": "/Users/saranboddu/miniconda3/bin/python",
+      "active_env_available": false,
+      "found_in": [
+        {
+          "interpreter": "/Users/saranboddu/miniconda3/bin/python",
+          "version": "1.9.0",
+          "path": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/sklearn/__init__.py"
+        },
+        {
+          "interpreter": "/opt/anaconda3/bin/python",
+          "version": "1.4.2",
+          "path": "/opt/anaconda3/lib/python3.12/site-packages/sklearn/__init__.py"
+        }
+      ]
+    },
+    "xgboost": {
+      "available": true,
+      "version": "3.3.0",
+      "path": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/xgboost/__init__.py",
+      "location": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/xgboost/__init__.py",
+      "interpreter": "/Users/saranboddu/miniconda3/bin/python",
+      "active_env_available": false,
+      "found_in": [
+        {
+          "interpreter": "/Users/saranboddu/miniconda3/bin/python",
+          "version": "3.3.0",
+          "path": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/xgboost/__init__.py"
+        }
+      ]
+    },
+    "lightgbm": {
+      "available": true,
+      "version": "4.6.0",
+      "path": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/lightgbm/__init__.py",
+      "location": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/lightgbm/__init__.py",
+      "interpreter": "/Users/saranboddu/miniconda3/bin/python",
+      "active_env_available": false,
+      "found_in": [
+        {
+          "interpreter": "/Users/saranboddu/miniconda3/bin/python",
+          "version": "4.6.0",
+          "path": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/lightgbm/__init__.py"
+        }
+      ]
+    },
+    "optuna": {
+      "available": true,
+      "version": "4.9.0",
+      "path": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/optuna/__init__.py",
+      "location": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/optuna/__init__.py",
+      "interpreter": "/Users/saranboddu/miniconda3/bin/python",
+      "active_env_available": false,
+      "found_in": [
+        {
+          "interpreter": "/Users/saranboddu/miniconda3/bin/python",
+          "version": "4.9.0",
+          "path": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/optuna/__init__.py"
+        }
+      ]
+    },
+    "pymoo": {
+      "available": false,
+      "version": null,
+      "path": null,
+      "location": null,
+      "interpreter": null,
+      "active_env_available": false,
+      "found_in": []
+    },
+    "mapie": {
+      "available": false,
+      "version": null,
+      "path": null,
+      "location": null,
+      "interpreter": null,
+      "active_env_available": false,
+      "found_in": []
+    },
+    "streamlit": {
+      "available": true,
+      "version": "1.58.0",
+      "path": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/streamlit/__init__.py",
+      "location": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/streamlit/__init__.py",
+      "interpreter": "/Users/saranboddu/miniconda3/bin/python",
+      "active_env_available": false,
+      "found_in": [
+        {
+          "interpreter": "/Users/saranboddu/miniconda3/bin/python",
+          "version": "1.58.0",
+          "path": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/streamlit/__init__.py"
+        },
+        {
+          "interpreter": "/opt/anaconda3/bin/python",
+          "version": "1.51.0",
+          "path": "/opt/anaconda3/lib/python3.12/site-packages/streamlit/__init__.py"
+        }
+      ]
+    },
+    "matplotlib": {
+      "available": true,
+      "version": "3.10.1",
+      "path": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/matplotlib/__init__.py",
+      "location": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/matplotlib/__init__.py",
+      "interpreter": "/Users/saranboddu/miniconda3/bin/python",
+      "active_env_available": false,
+      "found_in": [
+        {
+          "interpreter": "/Users/saranboddu/miniconda3/bin/python",
+          "version": "3.10.1",
+          "path": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/matplotlib/__init__.py"
+        },
+        {
+          "interpreter": "/opt/anaconda3/bin/python",
+          "version": "3.10.3",
+          "path": "/opt/anaconda3/lib/python3.12/site-packages/matplotlib/__init__.py"
+        }
+      ]
+    },
+    "plotly": {
+      "available": true,
+      "version": "6.8.0",
+      "path": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/plotly/__init__.py",
+      "location": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/plotly/__init__.py",
+      "interpreter": "/Users/saranboddu/miniconda3/bin/python",
+      "active_env_available": false,
+      "found_in": [
+        {
+          "interpreter": "/Users/saranboddu/miniconda3/bin/python",
+          "version": "6.8.0",
+          "path": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/plotly/__init__.py"
+        },
+        {
+          "interpreter": "/opt/anaconda3/bin/python",
+          "version": "5.22.0",
+          "path": "/opt/anaconda3/lib/python3.12/site-packages/plotly/__init__.py"
+        }
+      ]
+    },
+    "pytest": {
+      "available": true,
+      "version": "7.4.4",
+      "path": "/opt/anaconda3/lib/python3.12/site-packages/pytest/__init__.py",
+      "location": "/opt/anaconda3/lib/python3.12/site-packages/pytest/__init__.py",
+      "interpreter": "/opt/anaconda3/bin/python",
+      "active_env_available": true,
+      "found_in": [
+        {
+          "interpreter": "/opt/anaconda3/bin/python",
+          "version": "7.4.4",
+          "path": "/opt/anaconda3/lib/python3.12/site-packages/pytest/__init__.py"
+        },
+        {
+          "interpreter": "/Users/saranboddu/.venvs/aerograde_do/bin/python",
+          "version": "9.2.0",
+          "path": "/Users/saranboddu/.venvs/aerograde_do/lib/python3.12/site-packages/pytest/__init__.py"
+        }
+      ]
+    },
+    "ruff": {
+      "available": true,
+      "version": "0.15.21",
+      "path": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/ruff/__init__.py",
+      "location": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/ruff/__init__.py",
+      "interpreter": "/Users/saranboddu/miniconda3/bin/python",
+      "active_env_available": false,
+      "found_in": [
+        {
+          "interpreter": "/Users/saranboddu/miniconda3/bin/python",
+          "version": "0.15.21",
+          "path": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/ruff/__init__.py"
+        },
+        {
+          "interpreter": "/opt/anaconda3/bin/python",
+          "version": "0.12.0",
+          "path": "/opt/anaconda3/lib/python3.12/site-packages/ruff/__init__.py"
+        }
+      ]
+    },
+    "kaggle": {
+      "available": true,
+      "version": "2.2.3",
+      "path": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/kaggle/__init__.py",
+      "location": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/kaggle/__init__.py",
+      "interpreter": "/Users/saranboddu/miniconda3/bin/python",
+      "active_env_available": true,
+      "found_in": [
+        {
+          "interpreter": "/Users/saranboddu/miniconda3/bin/python",
+          "version": "2.2.3",
+          "path": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/kaggle/__init__.py"
+        },
+        {
+          "interpreter": "/opt/anaconda3/bin/python",
+          "version": "2.2.4",
+          "path": "/opt/anaconda3/lib/python3.12/site-packages/kaggle/__init__.py"
+        },
+        {
+          "interpreter": "/Users/saranboddu/.venvs/aerograde_do/bin/python",
+          "version": "2.2.6",
+          "path": "/Users/saranboddu/.venvs/aerograde_do/lib/python3.12/site-packages/kaggle/__init__.py"
+        }
+      ]
+    },
+    "huggingface_hub": {
+      "available": true,
+      "version": "0.34.4",
+      "path": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/huggingface_hub/__init__.py",
+      "location": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/huggingface_hub/__init__.py",
+      "interpreter": "/Users/saranboddu/miniconda3/bin/python",
+      "active_env_available": true,
+      "found_in": [
+        {
+          "interpreter": "/Users/saranboddu/miniconda3/bin/python",
+          "version": "0.34.4",
+          "path": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/huggingface_hub/__init__.py"
+        },
+        {
+          "interpreter": "/Users/saranboddu/.venvs/aerograde_do/bin/python",
+          "version": "2.8.0",
+          "path": "/Users/saranboddu/.venvs/aerograde_do/lib/python3.12/site-packages/huggingface_hub/__init__.py"
+        }
+      ]
+    },
+    "pyyaml": {
+      "available": true,
+      "version": "6.0.2",
+      "path": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/yaml/__init__.py",
+      "location": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/yaml/__init__.py",
+      "interpreter": "/Users/saranboddu/miniconda3/bin/python",
+      "active_env_available": true,
+      "found_in": [
+        {
+          "interpreter": "/Users/saranboddu/miniconda3/bin/python",
+          "version": "6.0.2",
+          "path": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/yaml/__init__.py"
+        },
+        {
+          "interpreter": "/opt/anaconda3/bin/python",
+          "version": "6.0.1",
+          "path": "/opt/anaconda3/lib/python3.12/site-packages/yaml/__init__.py"
+        },
+        {
+          "interpreter": "/Users/saranboddu/.venvs/aerograde_do/bin/python",
+          "version": "6.0.5",
+          "path": "/Users/saranboddu/.venvs/aerograde_do/lib/python3.12/site-packages/yaml/__init__.py"
+        }
+      ]
+    },
+    "pypdf": {
+      "available": true,
+      "version": "7.4.2",
+      "path": "/Users/saranboddu/.venvs/aerograde_do/lib/python3.12/site-packages/pypdf/__init__.py",
+      "location": "/Users/saranboddu/.venvs/aerograde_do/lib/python3.12/site-packages/pypdf/__init__.py",
+      "interpreter": "/Users/saranboddu/.venvs/aerograde_do/bin/python",
+      "active_env_available": true,
+      "found_in": [
+        {
+          "interpreter": "/Users/saranboddu/.venvs/aerograde_do/bin/python",
+          "version": "7.4.2",
+          "path": "/Users/saranboddu/.venvs/aerograde_do/lib/python3.12/site-packages/pypdf/__init__.py"
+        }
+      ]
+    },
+    "pymupdf": {
+      "available": true,
+      "version": "1.27.1",
+      "path": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/fitz/__init__.py",
+      "location": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/fitz/__init__.py",
+      "interpreter": "/Users/saranboddu/miniconda3/bin/python",
+      "active_env_available": true,
+      "found_in": [
+        {
+          "interpreter": "/Users/saranboddu/miniconda3/bin/python",
+          "version": "1.27.1",
+          "path": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/fitz/__init__.py"
+        },
+        {
+          "interpreter": "/Users/saranboddu/.venvs/aerograde_do/bin/python",
+          "version": "2.3",
+          "path": "/Users/saranboddu/.venvs/aerograde_do/lib/python3.12/site-packages/fitz/__init__.py"
+        }
+      ]
+    },
+    "numpy": {
+      "available": true,
+      "version": "1.26.4",
+      "path": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/numpy/__init__.py",
+      "location": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/numpy/__init__.py",
+      "interpreter": "/Users/saranboddu/miniconda3/bin/python",
+      "active_env_available": true,
+      "found_in": [
+        {
+          "interpreter": "/Users/saranboddu/miniconda3/bin/python",
+          "version": "1.26.4",
+          "path": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/numpy/__init__.py"
+        },
+        {
+          "interpreter": "/opt/anaconda3/bin/python",
+          "version": "1.26.4",
+          "path": "/opt/anaconda3/lib/python3.12/site-packages/numpy/__init__.py"
+        },
+        {
+          "interpreter": "/Users/saranboddu/.venvs/aerograde_do/bin/python",
+          "version": "2.6.0",
+          "path": "/Users/saranboddu/.venvs/aerograde_do/lib/python3.12/site-packages/numpy/__init__.py"
+        }
+      ]
+    },
+    "scipy": {
+      "available": true,
+      "version": "1.15.2",
+      "path": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/scipy/__init__.py",
+      "location": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/scipy/__init__.py",
+      "interpreter": "/Users/saranboddu/miniconda3/bin/python",
+      "active_env_available": false,
+      "found_in": [
+        {
+          "interpreter": "/Users/saranboddu/miniconda3/bin/python",
+          "version": "1.15.2",
+          "path": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/scipy/__init__.py"
+        },
+        {
+          "interpreter": "/opt/anaconda3/bin/python",
+          "version": "1.16.0",
+          "path": "/opt/anaconda3/lib/python3.12/site-packages/scipy/__init__.py"
+        }
+      ]
+    },
+    "pandas": {
+      "available": true,
+      "version": "3.0.5",
+      "path": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/pandas/__init__.py",
+      "location": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/pandas/__init__.py",
+      "interpreter": "/Users/saranboddu/miniconda3/bin/python",
+      "active_env_available": false,
+      "found_in": [
+        {
+          "interpreter": "/Users/saranboddu/miniconda3/bin/python",
+          "version": "3.0.5",
+          "path": "/Users/saranboddu/miniconda3/lib/python3.12/site-packages/pandas/__init__.py"
+        },
+        {
+          "interpreter": "/opt/anaconda3/bin/python",
+          "version": "2.2.2",
+          "path": "/opt/anaconda3/lib/python3.12/site-packages/pandas/__init__.py"
+        }
+      ]
+    },
+    "ocp": {
+      "available": false,
+      "version": null,
+      "path": null,
+      "location": null,
+      "interpreter": null,
+      "active_env_available": false,
+      "found_in": []
+    }
+  },
+  "cli_solvers": {
+    "ccx": {
+      "available": false,
+      "path": null,
+      "version": null,
+      "status_note": "not found on PATH or standard conda/venv/homebrew directories"
+    },
+    "openfast": {
+      "available": false,
+      "path": null,
+      "version": null,
+      "status_note": "not found on PATH or standard conda/venv/homebrew directories"
+    },
+    "gmsh": {
+      "available": true,
+      "path": "/opt/homebrew/bin/gmsh",
+      "version": "5.0.0-git",
+      "status_note": "ok"
+    },
+    "SONATA": {
+      "available": false,
+      "path": null,
+      "version": null,
+      "status_note": "not found on PATH or standard conda/venv/homebrew directories"
+    },
+    "ROSCO": {
+      "available": false,
+      "path": null,
+      "version": null,
+      "status_note": "not found on PATH or standard conda/venv/homebrew directories"
+    },
+    "docker": {
+      "available": true,
+      "path": "/opt/homebrew/bin/docker",
+      "version": "Docker version 29.10.1, build c48360f51c",
+      "status_note": "ok"
+    },
+    "colima": {
+      "available": true,
+      "path": "/opt/homebrew/bin/colima",
+      "version": "colima version 0.10.3",
+      "status_note": "ok"
+    },
+    "kaggle": {
+      "available": true,
+      "path": "/Users/saranboddu/miniconda3/bin/kaggle",
+      "version": "Kaggle CLI 2.2.3",
+      "status_note": "ok"
+    },
+    "conda": {
+      "available": true,
+      "path": "/Users/saranboddu/miniconda3/bin/conda",
+      "version": "conda 25.7.0",
+      "status_note": "ok"
+    },
+    "uv": {
+      "available": true,
+      "path": "/opt/homebrew/bin/uv",
+      "version": "uv 0.13.14 (Homebrew 2026-12-10 aarch64-apple-darwin)",
+      "status_note": "ok"
+    },
+    "git": {
+      "available": true,
+      "path": "/usr/bin/git",
+      "version": "git version 2.54.0 (Apple Git-157)",
+      "status_note": "ok"
+    },
+    "gh": {
+      "available": true,
+      "path": "/var/folders/hj/x8c3v40n39xbv2g6fjkr7kqh0000gn/T/agy-plugin-cli-1362062339/gh",
+      "version": "gh: github/github needs authentication (not signed in). Show the user this card on its own line:",
+      "status_note": "binary present (version probe rc=1)"
+    },
+    "ruff": {
+      "available": true,
+      "path": "/Users/saranboddu/miniconda3/bin/ruff",
+      "version": "ruff 0.15.21",
+      "status_note": "ok"
+    },
+    "pytest": {
+      "available": true,
+      "path": "/Users/saranboddu/.venvs/aerograde_do/bin/pytest",
+      "version": "pytest 9.2.0",
+      "status_note": "ok"
+    }
+  },
+  "platform_recommendations": {
+    "recommended_python": "3.12 (~/miniconda3/envs/aerograde_do or ~/.venvs/aerograde_do)",
+    "aerograde_do_env_ready": false,
+    "missing_primary_solvers": [
+      "ccx",
+      "openfast",
+      "SONATA",
+      "ROSCO"
+    ],
+    "macos_arm64_native": {
+      "supported": [
+        "openfast (conda-forge, arm64)",
+        "calculix/ccx (conda-forge, arm64)",
+        "rosco (conda-forge, arm64)",
+        "gmsh (Homebrew / conda-forge, arm64)",
+        "build123d + ocp (conda-forge / PyPI, Python 3.12)",
+        "pymoo, mapie, torch (MPS), scikit-learn, xgboost, lightgbm, optuna, streamlit"
+      ],
+      "caveats": [
+        "Default Homebrew python3 is 3.15.2 \u2014 never use for Phase 1+ CAD/ML stack; target Python 3.12.",
+        "16 GiB unified RAM caps large 3D shell/solid CalculiX FEM sweeps and deep ensembles.",
+        "Seatbelt sandbox blocks ~/miniconda3 and /opt/anaconda3 unless executed outside sandbox."
+      ]
+    },
+    "linux_x86_64_docker_or_kaggle": {
+      "required_for": [
+        "WISDEM/SONATA (pythonocc-core + ANBA4/VABS; requires CONDA_SUBDIR=osx-64 Rosetta 2 or linux/amd64 Docker)"
+      ],
+      "recommended_for": [
+        "Reproducible Linux x86_64 CI parity (colima + docker --platform linux/amd64)",
+        "Large multi-fidelity CalculiX/OpenFAST/PyTorch surrogate sweeps (Kaggle CPU/GPU workers)"
+      ]
+    },
+    "solver_notes": {
+      "ccx": "not found on PATH or standard conda/venv/homebrew directories",
+      "openfast": "not found on PATH or standard conda/venv/homebrew directories",
+      "SONATA": "not found on PATH or standard conda/venv/homebrew directories",
+      "ROSCO": "not found on PATH or standard conda/venv/homebrew directories",
+      "build123d_pkg": "missing \u2014 install in Python 3.12 aerograde_do env"
+    },
+    "bootstrap_commands": [
+      "conda create -y -n aerograde_do -c conda-forge python=3.12 openfast calculix rosco gmsh python-gmsh ocp pymoo mapie meshio pyvista trimesh pypdf pymupdf pyyaml pytest ruff numpy scipy pandas scikit-learn xgboost lightgbm optuna matplotlib plotly streamlit huggingface_hub kaggle",
+      "conda create -y -n sonata_x64 -c conda-forge CONDA_SUBDIR=osx-64 python=3.11  # isolated Rosetta 2 env for WISDEM/SONATA"
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+# AeroGrade-DO — Manufacturable Variable-Density Grading & DFM Config
+# Explicit contrast: rejects unmanufacturable 3D porous SIMP voxels in favor of
+# 5 female-mold VARI-compatible spanwise zones (i = 1..5).
+
+schema_version: "1.0"
+unit_system: "SI (m, kg, s, N, Pa, rad)"
+
+span_zones:
+  count: 5
+  names: ["Z1_root", "Z2_inner", "Z3_mid", "Z4_outer", "Z5_tip"]
+  normalized_edges_r_R: [0.0, 0.15, 0.35, 0.60, 0.85, 1.0]
+  blade_length_m: 61.5
+  source: "AeroGrade-DO 5-zone design parameterization"
+  status: "provisional_literature_range"
+
+design_variable_bounds:
+  spar_cap_thickness_m:
+    min: [0.030, 0.025, 0.020, 0.012, 0.006]
+    max: [0.120, 0.100, 0.080, 0.055, 0.030]
+    commercial_ply_thickness_m: 0.00047
+    source: "SAND2013-2569 Table 5 ply thickness (0.47 mm UD); zone bounds provisional"
+    status: "provisional_literature_range"
+  hybrid_carbon_fraction_phi:
+    min: 0.0
+    max: 1.0
+    notes: "0.0 = pure E-glass UD (E-LT-5500), 1.0 = pure carbon UD (Newport NB307 / literature CFRP)"
+    status: "provisional_literature_range"
+  core_foam_density_kg_m3:
+    min: 60.0
+    max: 200.0
+    commercial_grades_kg_m3: [60.0, 80.0, 100.0, 130.0, 160.0, 200.0]
+    quarantined_literature_anomaly:
+      grade: "Divinycell H250 (Polymers 2022, 14, 3522 Table 1)"
+      reported_comp_modulus_MPa: 4000.0
+      action: "QUARANTINED — probable paper typo; set null and NEVER hardcode into structural models"
+      effective_value_Pa: null
+    source: "Commercial closed-cell PVC foam range (SAND2013-2569 Table 5; Polymers 2022, 14, 3522)"
+    status: "provisional_literature_range"
+
+ply_drop_and_vari_dfm:
+  max_taper_slope_ratio: 0.05
+  notes: "Max |t_{i+1} - t_i| / L_trans <= 1:20 (provisional composite blade DFM rule)"
+  max_stiffness_jump_ratio_E: 1.8
+  max_core_density_step_kg_m3: 80.0
+  enforce_symmetric_laminate: true
+  trailing_edge_min_thickness_m: 0.005
+  vari_risk_flags:
+    thick_root_threshold_m: 0.090
+    notes: "Flags elevated dry-spot / fiber-bridging risk for thick root VARI infusion"
+  status: "provisional_literature_range"
+
+parasitic_mass_allowances_kg:
+  gelcoat_kg:
+    value: 29.0
+    source: "SAND2013-2569 Table 35"
+    status: "verified"
+  leading_edge_erosion_protection_kg:
+    value: 45.0
+    source: "Provisional tip coating allowance"
+    status: "provisional_literature_range"
+  steel_root_bushings_flange_kg:
+    value: 650.0
+    source: "Provisional root hardware allowance (verify vs. detailed root CAD-04)"
+    status: "provisional_literature_range"
+  adhesive_paste_kg:
+    value: 420.0
+    source: "Provisional shear-web/LE/TE bondline paste allowance"
+    status: "provisional_literature_range"
+  lightning_protection_system_kg:
+    value: 60.0
+    source: "Provisional LPS receptor/cable allowance"
+    status: "provisional_literature_range"
+
+hybrid_interface_audit:
+  check_ilss_proxy: true
+  check_bondline_shear: true
+  check_thermal_hygroscopic_mismatch_note: true
+  ilss_allowable_Pa: null
+  adhesive_shear_allowable_Pa: null
+  notes: "Populate exact ILSS / paste allowables from manufacturer datasheet before Phase 2 pass/fail gating"
+  status: "provisional_literature_range"

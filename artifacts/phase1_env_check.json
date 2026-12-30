@@ -1,0 +1,54 @@
+{
+  "python_executable": "/Users/saranboddu/miniconda3/envs/aerograde_do/bin/python",
+  "python_version": "3.12.16",
+  "packages": {
+    "build123d": {
+      "available": true,
+      "version": "0.15.0"
+    },
+    "OCP": {
+      "available": true,
+      "version": "8.0.2.0"
+    },
+    "gmsh": {
+      "available": true,
+      "version": "4.15.2"
+    },
+    "meshio": {
+      "available": true,
+      "version": "5.3.5"
+    },
+    "pyvista": {
+      "available": true,
+      "version": "0.49.3"
+    },
+    "trimesh": {
+      "available": true,
+      "version": "5.2.6"
+    },
+    "scipy": {
+      "available": true,
+      "version": "1.18.1"
+    },
+    "numpy": {
+      "available": true,
+      "version": "2.5.5"
+    },
+    "yaml": {
+      "available": true,
+      "version": "6.0.5"
+    },
+    "matplotlib": {
+      "available": true,
+      "version": "3.11.2"
+    }
+  },
+  "gmsh_cli_path": "/Users/saranboddu/miniconda3/envs/aerograde_do/bin/gmsh",
+  "gmsh_cli_version": "4.15.2",
+  "gmsh_parity_note": "API/CLI match",
+  "ccx_native_path": "/Users/saranboddu/miniconda3/envs/aerograde_do/bin/ccx",
+  "ccx_native_version": "This is Version 2.24",
+  "colima_running": false,
+  "docker_solvers_image": false,
+  "core_cad_mesh_ready": true
+}

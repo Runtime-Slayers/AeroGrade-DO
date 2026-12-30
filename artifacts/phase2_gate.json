@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "project": "AeroGrade-DO",
+  "phase": "phase_2",
+  "status": "PASS",
+  "baseline_pdf_intact": true,
+  "bem_l1_power_MW": 5.3336,
+  "bem_l1_thrust_kN": 734.63,
+  "bem_l1_Cp": 0.4723,
+  "fem_eq_err_y_pct": 0.00408,
+  "fem_tip_deflection_m": 1.98773,
+  "fem_freqs_Hz": [
+    0.6173,
+    0.9573,
+    1.8913,
+    3.6799
+  ],
+  "fem_buckling_factors": [
+    7.5659,
+    7.8909,
+    8.1806
+  ],
+  "fem_peak_tsai_wu_root": 0.41262,
+  "section_blade_mass_kg": 17639.2,
+  "section_rotor_J_kg_m2": 38488413.5,
+  "campbell_flap1_vs_3p_pct": 11.84,
+  "del_flap_m10_MNm": 3.4515,
+  "hybrid_dfm_ok": true,
+  "phase_3_started": false
+}

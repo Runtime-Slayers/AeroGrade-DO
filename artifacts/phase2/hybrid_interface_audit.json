@@ -1,0 +1,146 @@
+{
+  "schema_version": "1.0",
+  "baseline_uniform": {
+    "t_zones_m": [
+      0.08,
+      0.068,
+      0.055,
+      0.038,
+      0.02
+    ],
+    "phi_zones": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rho_c_zones_kg_m3": [
+      200.0,
+      200.0,
+      200.0,
+      200.0,
+      200.0
+    ],
+    "vari_thick_root_risk": false,
+    "transitions": [
+      {
+        "interface": "Z1->Z2",
+        "ply_drop_slope": 0.00111,
+        "slope_ok": true,
+        "stiffness_jump_ratio": 1.0,
+        "stiffness_jump_ok": true,
+        "core_density_step_kg_m3": 0.0,
+        "core_step_ok": true,
+        "thermal_hygroscopic_mismatch_flag": false,
+        "ilss_proxy_MPa": 0.0
+      },
+      {
+        "interface": "Z2->Z3",
+        "ply_drop_slope": 0.00094,
+        "slope_ok": true,
+        "stiffness_jump_ratio": 1.0,
+        "stiffness_jump_ok": true,
+        "core_density_step_kg_m3": 0.0,
+        "core_step_ok": true,
+        "thermal_hygroscopic_mismatch_flag": false,
+        "ilss_proxy_MPa": 0.0
+      },
+      {
+        "interface": "Z3->Z4",
+        "ply_drop_slope": 0.00111,
+        "slope_ok": true,
+        "stiffness_jump_ratio": 1.0,
+        "stiffness_jump_ok": true,
+        "core_density_step_kg_m3": 0.0,
+        "core_step_ok": true,
+        "thermal_hygroscopic_mismatch_flag": false,
+        "ilss_proxy_MPa": 0.0
+      },
+      {
+        "interface": "Z4->Z5",
+        "ply_drop_slope": 0.00146,
+        "slope_ok": true,
+        "stiffness_jump_ratio": 1.0,
+        "stiffness_jump_ok": true,
+        "core_density_step_kg_m3": 0.0,
+        "core_step_ok": true,
+        "thermal_hygroscopic_mismatch_flag": false,
+        "ilss_proxy_MPa": 0.0
+      }
+    ],
+    "all_dfm_ok": true
+  },
+  "hybrid_graded_preview": {
+    "t_zones_m": [
+      0.075,
+      0.06,
+      0.048,
+      0.032,
+      0.018
+    ],
+    "phi_zones": [
+      0.0,
+      0.2,
+      0.35,
+      0.5,
+      0.5
+    ],
+    "rho_c_zones_kg_m3": [
+      200.0,
+      160.0,
+      130.0,
+      100.0,
+      60.0
+    ],
+    "vari_thick_root_risk": false,
+    "transitions": [
+      {
+        "interface": "Z1->Z2",
+        "ply_drop_slope": 0.00139,
+        "slope_ok": true,
+        "stiffness_jump_ratio": 1.348,
+        "stiffness_jump_ok": true,
+        "core_density_step_kg_m3": 40.0,
+        "core_step_ok": true,
+        "thermal_hygroscopic_mismatch_flag": false,
+        "ilss_proxy_MPa": 2.348
+      },
+      {
+        "interface": "Z2->Z3",
+        "ply_drop_slope": 0.00087,
+        "slope_ok": true,
+        "stiffness_jump_ratio": 1.194,
+        "stiffness_jump_ok": true,
+        "core_density_step_kg_m3": 30.0,
+        "core_step_ok": true,
+        "thermal_hygroscopic_mismatch_flag": false,
+        "ilss_proxy_MPa": 1.761
+      },
+      {
+        "interface": "Z3->Z4",
+        "ply_drop_slope": 0.00104,
+        "slope_ok": true,
+        "stiffness_jump_ratio": 1.162,
+        "stiffness_jump_ok": true,
+        "core_density_step_kg_m3": 30.0,
+        "core_step_ok": true,
+        "thermal_hygroscopic_mismatch_flag": false,
+        "ilss_proxy_MPa": 1.761
+      },
+      {
+        "interface": "Z4->Z5",
+        "ply_drop_slope": 0.00114,
+        "slope_ok": true,
+        "stiffness_jump_ratio": 1.0,
+        "stiffness_jump_ok": true,
+        "core_density_step_kg_m3": 40.0,
+        "core_step_ok": true,
+        "thermal_hygroscopic_mismatch_flag": false,
+        "ilss_proxy_MPa": 0.0
+      }
+    ],
+    "all_dfm_ok": true
+  },
+  "note": "ILSS/adhesive allowables remain null in materials_dfm.yaml until datasheet lock."
+}

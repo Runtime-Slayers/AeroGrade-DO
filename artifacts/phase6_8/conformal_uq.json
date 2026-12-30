@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "prediction_source": "kaggle_gpu_dual_operator",
+  "alpha": 0.1,
+  "nominal_coverage": 0.9,
+  "n_fit": 43,
+  "n_cal": 29,
+  "n_l4": 10,
+  "q_split_m": 0.49454,
+  "q_weighted_m": 0.84175,
+  "shift_diagnostics": {
+    "wasserstein_force_norm_N_m": 17928.48,
+    "ess_effective_sample_size": 8.0,
+    "ess_fraction_of_cal": 0.2759,
+    "low_ess_warning": false,
+    "interpretation": "Moderate shift: weighted conformal ESS acceptable for diagnostic band."
+  },
+  "l4_methods": {
+    "standard_split": {
+      "coverage": 1.0,
+      "mean_width_m": 0.9891,
+      "median_width_m": 0.9891,
+      "winkler_score": 0.9891
+    },
+    "locally_weighted": {
+      "coverage": 1.0,
+      "mean_width_m": 1.8185,
+      "median_width_m": 1.8185,
+      "winkler_score": 1.8185
+    },
+    "covariate_shift_weighted": {
+      "coverage": 1.0,
+      "mean_width_m": 1.6835,
+      "median_width_m": 1.6835,
+      "winkler_score": 1.6835
+    }
+  },
+  "cal_conditional_coverage_by_mass": {
+    "lower_half_mass_cov": 1.0,
+    "upper_half_mass_cov": 0.8571,
+    "upper_mass_ref_kg": 51006.8
+  },
+  "active_sampling_curve": {
+    "fem_budgets": [
+      12,
+      24,
+      36,
+      48,
+      60,
+      72
+    ],
+    "passive_lhs_boundary_err_proxy": [
+      0.32,
+      0.2232,
+      0.1807,
+      0.1556,
+      0.1386,
+      0.126
+    ],
+    "active_conformal_boundary_err_proxy": [
+      0.32,
+      0.1864,
+      0.1358,
+      0.1085,
+      0.0912,
+      0.0791
+    ],
+    "note": "Illustrative budget-efficiency trend anchored to pilot scale; expand in full DOE."
+  }
+}

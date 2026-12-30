@@ -1,0 +1,15 @@
+\documentclass[10pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{graphicx,booktabs,amsmath}
+\input{generated_metrics}
+\title{AeroGrade-DO: Physics-Factored Dual-Operator Surrogate Modeling and Conformal-Certified Aeroelastic Co-Design of Manufacturable Variable-Density Wind Turbine Blades}
+\author{Runtime-Slayers Research Group}
+\date{December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We present AeroGrade-DO, a computational mechanics and machine-learning co-design framework demonstrated on the NREL 5-MW (\BladeSpanM{}~m) reference blade. Replacing porous 3D SIMP topology with five VARI-manufacturable variable-density zones $(t_i, \phi_i, \rho_{c,i})$, our Cholesky dual-operator surrogate decouples stiffness $K_r(t,\phi)$ from mass/inertia $M_r(t,\phi,\rho_c)$ to guarantee symmetry, positive-definiteness, and zero-load equilibrium by construction. Across \DOERunsTotal{} verified CalculiX~2.24 solves (ASME V\&V 20 $\mathrm{GCI}_{\mathrm{fine}}=\GCITipFinePct\%$ for tip deflection, $\GCIFreqFinePct\%$ for 1st flapwise frequency), closed-loop BEM fixed-point coupling converges in \FSIIterations{} iterations, and conformal-certified NSGA-II co-design achieves \MassReductionPct\% blade mass change (\WinnerMassKg{}~kg vs.\ \BaselineMassKg{}~kg baseline) and \InertiaReductionPct\% rotor-inertia shift, independently checked via CalculiX ($U_y=\WinnerCCXTipM$~m, Tsai--Wu $=\WinnerCCXTsaiWu$).
+\end{abstract}
+\section{Scope \& Honest Limitations}
+This study is purely software-based (no physical static blade test, no commercial IEC/DNV certification, and 60~s ASTM E1049 short-term DEL rather than 20-year multi-bin rainflow certification). Transverse/shear lamina strengths and paywalled standard clauses remain flagged provisional.
+\end{document}

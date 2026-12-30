@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "status": "PASS",
+  "mesh_level": "medium",
+  "load_case": "L1_rated_steady",
+  "applied_fy_N": 244876.69,
+  "reaction_fy_N": 244866.7,
+  "applied_fx_N": 38643.54,
+  "reaction_fx_N": 38646.98,
+  "equilibrium_error_y_pct": 0.00408,
+  "equilibrium_error_x_pct": 0.0089,
+  "tip_deflection_y_m": 1.98773,
+  "frequencies_Hz": [
+    0.6173,
+    0.9573,
+    1.8913,
+    3.6799,
+    4.0943,
+    6.8044
+  ],
+  "buckling_load_factors": [
+    7.5659,
+    7.8909,
+    8.1806
+  ],
+  "peak_tsai_wu_root": 0.41262,
+  "peak_hashin_root": 0.26767,
+  "strength_status_note": "mixed_verified_longitudinal_provisional_transverse_shear",
+  "solve_time_s": 12.86,
+  "vs_sand2013_ref": {
+    "sand_flap1_Hz": 0.87,
+    "sand_edge1_Hz": 1.06,
+    "flap1_delta_pct": -29.05,
+    "edge1_delta_pct": -9.69,
+    "iec_61400_5_freq_tol_pct": 5.0,
+    "note": "Delta reflects homogenized Phase 2 baseline vs. detailed NuMAD/ANSYS SAND2013-2569 layup; tune spar-cap laminate distribution in Phase 3 DOE."
+  }
+}

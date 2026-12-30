@@ -1,0 +1,685 @@
+{
+  "schema_version": "1.0",
+  "audit_timestamp_utc": "2026-12-29T11:45:46Z",
+  "project": "AeroGrade-DO",
+  "target_baseline": "NREL 5-MW 61.5 m reference turbine (Jonkman et al., 2009)",
+  "probe_bounds": {
+    "limit_per_query_per_source": 10,
+    "downloaded_large_blobs": false,
+    "credentials_logged": false
+  },
+  "overall_verdict": "none suitable \u2014 pure physics solvers used",
+  "overall_rationale": "Bounded Kaggle and Hugging Face discovery (limit=10 per query) returned zero datasets containing NREL 5-MW 61.5 m aeroelastic composite blade models, 5-zone variable-density layups, full 360-deg DU/NACA64 polars, or 10-20 Hz IEC turbulent gust inflows. AeroGrade-DO relies strictly on verified physics solvers (BEM + CalculiX/shell FEM + OpenFAST 5-MW baseline + IEC gust generator).",
+  "queries": [
+    {
+      "query": "wind turbine SCADA",
+      "kaggle": {
+        "method": "kaggle datasets list --csv",
+        "status": "ok",
+        "returned": 10,
+        "candidates": [
+          {
+            "rank": 1,
+            "id": "berkerisen/wind-turbine-scada-dataset",
+            "title": "Wind Turbine Scada Dataset",
+            "url": "https://www.kaggle.com/datasets/berkerisen/wind-turbine-scada-dataset",
+            "size": "1571389",
+            "last_updated": "2019-03-07 13:17:54.907000",
+            "download_count": "30515",
+            "usability_rating": "0.5882353",
+            "license": "Unknown (listed as Unknown on Kaggle)",
+            "size_bytes": 1571389,
+            "files": [
+              "T1.csv (3,971,851 B)"
+            ],
+            "sampling_rate": "10-minute intervals (Jan 1 2018 - Dec 13 2018, ~50,500 rows)",
+            "missingness": "Time gaps reported in 2018 intervals (maintenance/below cut-in); 50,530/50,500 valid rows reported in literature",
+            "provenance": "Single commercial wind turbine at Yalova wind farm, Turkey (model unspecified)",
+            "suitability_verdict": "NOT SUITABLE for AeroGrade-DO co-design \u2014 10-min averaged operational SCADA only; no blade strain/load/composite channels, unknown turbine model, unknown license, too coarse for 60s gust ODE.",
+            "units": [
+              "Date/Time",
+              "LV ActivePower (kW)",
+              "Wind Speed (m/s)",
+              "Theoretical_Power_Curve (kWh)",
+              "Wind Direction (deg)"
+            ]
+          },
+          {
+            "rank": 2,
+            "id": "aiwithcagri/wind-turbine-gearbox-anomaly-detection-5year-scada",
+            "title": "Wind Turbine Gearbox Anomaly Detection 5Year SCADA",
+            "url": "https://www.kaggle.com/datasets/aiwithcagri/wind-turbine-gearbox-anomaly-detection-5year-scada",
+            "size": "6633388",
+            "last_updated": "2026-02-26 06:23:16.847000",
+            "download_count": "878",
+            "usability_rating": "1",
+            "license": "Unknown / not stated on Kaggle or HF mirror",
+            "size_bytes": 6633388,
+            "files": [
+              "turbine_5yr_complex_data.csv (16,213,536 B)",
+              "turbine_5yr_labeled_data.csv (16,770,571 B)"
+            ],
+            "sampling_rate": "10-minute intervals (525,600 samples over 5 years)",
+            "missingness": "Not stated on dataset card",
+            "provenance": "Unspecified utility-scale wind turbine (gearbox monitoring)",
+            "suitability_verdict": "NOT SUITABLE \u2014 gearbox condition monitoring only; no rotor/blade aeroelastic variables, no wind gust or blade load time series, license unknown.",
+            "units": [
+              "DateTime",
+              "lubrication oil temp (C)",
+              "gearbox bearing temp (C)",
+              "3-axis vibration (g/m/s^2)",
+              "lubrication pressure (bar)",
+              "metallic debris (count/ml)"
+            ]
+          },
+          {
+            "rank": 3,
+            "id": "azizkasimov/wind-turbine-scada-data-for-early-fault-detection",
+            "title": "Wind Turbine SCADA Data For Early Fault Detection",
+            "url": "https://www.kaggle.com/datasets/azizkasimov/wind-turbine-scada-data-for-early-fault-detection",
+            "size": "12534289387",
+            "last_updated": "2025-09-17 00:47:42.900000",
+            "download_count": "10393",
+            "usability_rating": "0.9411765",
+            "license": "CC BY-SA 4.0",
+            "size_bytes": 12534289387,
+            "files": [
+              "README.md",
+              "README.txt",
+              "Wind Farm A/comma_event_info.csv",
+              "Wind Farm A/comma_feature_description.csv",
+              "Wind Farm A/datasets/*.csv (~36 MB each, 95 datasets across Wind Farms A/B/C)"
+            ],
+            "sampling_rate": "10-minute frequency",
+            "missingness": "Status-type quality labels included; 44 anomaly + 51 normal datasets; Wind Farms B & C sensors anonymized",
+            "provenance": "Fraunhofer IEE 'CARE to Compare' (Zenodo DOI: 10.5281/zenodo.15846963 / 10.5281/zenodo.10958774, Fordatis DOI: 10.24406/fordatis/343); Wind Farm A (5 onshore Portugal EDP turbines) + Wind Farms B & C (offshore Germany)",
+            "suitability_verdict": "NOT SUITABLE for replacing BEM/FEM/OpenFAST \u2014 10-min anonymized SCADA anomaly benchmark (~12.5 GB), no blade composite layup/geometry or 1-20 Hz gust/aeroelastic load coupling.",
+            "units": [
+              "time_stamp",
+              "asset_id",
+              "id",
+              "train_test",
+              "status_type_id",
+              "sensor_x_{avg,min,max,std}",
+              "power_x_{avg,min,max,std} (units in comma_feature_description.csv)"
+            ]
+          },
+          {
+            "rank": 4,
+            "id": "pythonafroz/wind-turbine-scada-data",
+            "title": "Wind Turbine SCADA data",
+            "url": "https://www.kaggle.com/datasets/pythonafroz/wind-turbine-scada-data",
+            "size": "401622290",
+            "last_updated": "2024-09-11 05:46:09.740000",
+            "download_count": "965",
+            "usability_rating": "0.8235294",
+            "license": "Not specified on Kaggle page (source Zenodo 10.5281/zenodo.8192149)",
+            "size_bytes": 401622290,
+            "files": [
+              "Aventa_AV7_IET_OST_SCADA.csv (3.13 GB)",
+              "Aventa_AV_7_IET_OST_WT_metadata.json (1,303 B)",
+              "SCADA_Channels_Metadata.csv (2,126 B)"
+            ],
+            "sampling_rate": "1 Hz",
+            "missingness": "Not stated on Kaggle page",
+            "provenance": "Aventa AV-7 (6 kW) IET-OST research wind turbine, Taggenberg, Switzerland (Barber et al., 2023, Zenodo DOI: 10.5281/zenodo.8192149)",
+            "suitability_verdict": "NOT SUITABLE \u2014 6 kW micro-research turbine (~3 orders of magnitude smaller than NREL 5-MW), no blade structural stress/strain/composite channels.",
+            "units": [
+              "Datetime",
+              "RotorSpeed (RPM)",
+              "GeneratorSpeed (RPM)",
+              "GeneratorTemperature (C)",
+              "WindSpeed (m/s)",
+              "PowerOutput (kW)",
+              "SpeiseSpannung (V)",
+              "StatusAnlage",
+              "MaxWindHeute",
+              "offsetWindDirection (deg)",
+              "PitchDeg (deg)"
+            ]
+          },
+          {
+            "rank": 5,
+            "id": "morteneghj/vestas-v100-pitch-power-windspeed",
+            "title": "Vestas V100 - Pitch - Power - Windspeed",
+            "url": "https://www.kaggle.com/datasets/morteneghj/vestas-v100-pitch-power-windspeed",
+            "size": "2525183",
+            "last_updated": "2024-09-05 01:30:38.363000",
+            "download_count": "878",
+            "usability_rating": "1",
+            "license": "Not specified",
+            "size_bytes": 2525183,
+            "files": [
+              "SCADA DATA.TXT (31,320,758 B)"
+            ],
+            "sampling_rate": "10-minute intervals",
+            "missingness": "Not stated",
+            "provenance": "Vestas V100 2 MW turbine at Loegtved, Kalundborg, Denmark (Vestas Business Online export)",
+            "suitability_verdict": "NOT SUITABLE \u2014 10-min 2 MW operational pitch/power/wind only; no blade structural properties, no sub-second gusts, license unspecified.",
+            "units": [
+              "PCTimeStamp",
+              "WTG01_Ambient WindSpeed Avg. (1)",
+              "WTG01_Blades PitchAngle Avg. (2)",
+              "WTG01_Grid Production Power Avg. (3) (units omitted in text)"
+            ]
+          },
+          {
+            "rank": 6,
+            "id": "alexmoskvin1/windturbinescada",
+            "title": "wind-turbine-scada",
+            "url": "https://www.kaggle.com/datasets/alexmoskvin1/windturbinescada",
+            "size": "2034222",
+            "last_updated": "2021-09-12 21:33:57.353000",
+            "download_count": "384",
+            "usability_rating": "0.11764706",
+            "license": "Not verified (low usability 0.118)",
+            "size_bytes": 2034222,
+            "files": [
+              "Not inspected (low usability mirror)"
+            ],
+            "sampling_rate": "Not stated",
+            "missingness": "Not stated",
+            "provenance": "Unverified community upload (usabilityRating 0.118)",
+            "suitability_verdict": "NOT SUITABLE \u2014 low usability undocumented SCADA upload.",
+            "units": [
+              "Not stated"
+            ]
+          },
+          {
+            "rank": 7,
+            "id": "javierbarrnun/wind-turbine-scada-sample",
+            "title": "Wind Turbine SCADA sample",
+            "url": "https://www.kaggle.com/datasets/javierbarrnun/wind-turbine-scada-sample",
+            "size": "10286582",
+            "last_updated": "2024-11-11 16:40:17.403000",
+            "download_count": "61",
+            "usability_rating": "0.4117647",
+            "license": "Not verified",
+            "size_bytes": 10286582,
+            "files": [
+              "Not inspected (sample upload)"
+            ],
+            "sampling_rate": "Not stated",
+            "missingness": "Not stated",
+            "provenance": "Community SCADA sample",
+            "suitability_verdict": "NOT SUITABLE \u2014 undocumented SCADA sample.",
+            "units": [
+              "Not stated"
+            ]
+          },
+          {
+            "rank": 8,
+            "id": "vossmoos/vestas-v52-wind-turbine-scada-synthetic-granada",
+            "title": "Vestas V52 Wind Turbine SCADA Synthetic Granada",
+            "url": "https://www.kaggle.com/datasets/vossmoos/vestas-v52-wind-turbine-scada-synthetic-granada",
+            "size": "7373738",
+            "last_updated": "2025-09-19 14:50:59.990000",
+            "download_count": "91",
+            "usability_rating": "0.7058824",
+            "license": "Not specified",
+            "size_bytes": 7373738,
+            "files": [
+              "dataset_passport.html",
+              "early_gearbox_bearing_wear_elevated_temp_data.csv",
+              "early_yaw_bearing_wear_increased_yaw_error_20250919_153935.csv",
+              "high_wind_power_regulation_simulation.csv",
+              "normal_operation_moderate_wind_data.csv"
+            ],
+            "sampling_rate": "1-minute aggregated",
+            "missingness": "GenTemp coded 999 when inactive",
+            "provenance": "Artificially generated synthetic SCADA for Vestas V52 (850 kW) in Granada by Simulated Experience Studio",
+            "suitability_verdict": "NOT SUITABLE \u2014 synthetic 850 kW fault-scenario SCADA at 1-min resolution; no 5-MW blade structural or aeroelastic coupling.",
+            "units": [
+              "Timestamps (ISO 8601)",
+              "WindSpeed/StdDev (m/s)",
+              "WindDirAbs/Rel (deg)",
+              "Power/Max/Min/StdDev (kW)",
+              "AvgRPow (kVAR)",
+              "Pitch (deg)",
+              "GenRPM/RotorRPM (RPM)",
+              "Temperatures (C)"
+            ]
+          },
+          {
+            "rank": 9,
+            "id": "pythonafroz/wind-turbine-structural-health-monitoring-data",
+            "title": "Wind Turbine Structural Health Monitoring Data",
+            "url": "https://www.kaggle.com/datasets/pythonafroz/wind-turbine-structural-health-monitoring-data",
+            "size": "870589279",
+            "last_updated": "2024-05-02 05:11:28.830000",
+            "download_count": "448",
+            "usability_rating": "0.5882353",
+            "license": "Not specified on Kaggle page (Zenodo Chalmers SHM 2023)",
+            "size_bytes": 870589279,
+            "files": [
+              "B1_CL4_100.csv (2.76 GB)",
+              "B1_CL4_20.csv (174 MB)",
+              "Bjorko_Sensors_Specs_Metadata.csv",
+              "Bjorko_digital_io_states_mappings.csv",
+              "Bjorko_modes_mapping.{csv,json}",
+              "_Chalmers -Wind turbine.pdf",
+              "_Chalmers wind turbine description 220121-short.pdf"
+            ],
+            "sampling_rate": "20 Hz and 100 Hz (July 2022 - Aug 2023)",
+            "missingness": "Not stated on Kaggle page",
+            "provenance": "Chalmers research turbine on Bjorko island, Sweden (Fogelstrom et al., 2023, Zenodo): 45 kW, 75 rpm, 7.5 m carbon-fiber blades, 15.9 m rotor",
+            "suitability_verdict": "NOT SUITABLE for NREL 5-MW co-design \u2014 45 kW / 7.5 m blade SHM data (wrong scale & fixed layup; cannot parameterize 5-zone variable-density 61.5 m FEM).",
+            "units": [
+              "69 SCADA + structural vibration + nacelle accel + tower/blade bending moment channels (units in Bjorko_Sensors_Specs_Metadata.csv)"
+            ]
+          },
+          {
+            "rank": 10,
+            "id": "sulymansifat/wind-turbine-scada-dataset",
+            "title": "Wind Turbine Scada Dataset",
+            "url": "https://www.kaggle.com/datasets/sulymansifat/wind-turbine-scada-dataset",
+            "size": "1571389",
+            "last_updated": "2025-09-22 06:39:06.870000",
+            "download_count": "51",
+            "usability_rating": "0.29411766",
+            "license": "Unknown (exact byte-size duplicate 1,571,389 B of berkerisen/wind-turbine-scada-dataset)",
+            "size_bytes": 1571389,
+            "files": [
+              "Duplicate of berkerisen/wind-turbine-scada-dataset"
+            ],
+            "sampling_rate": "10-minute intervals",
+            "missingness": "Duplicate of berkerisen",
+            "provenance": "Re-upload of berkerisen/wind-turbine-scada-dataset",
+            "suitability_verdict": "NOT SUITABLE \u2014 exact re-upload of rank 1 10-min SCADA dataset.",
+            "units": [
+              "Duplicate of berkerisen"
+            ]
+          }
+        ]
+      },
+      "huggingface": {
+        "method": "huggingface_hub.HfApi.list_datasets",
+        "status": "ok",
+        "returned": 4,
+        "candidates": [
+          {
+            "rank": 1,
+            "id": "kevykibbz/wind-turbine-scada-data-for-early-fault-detection",
+            "url": "https://huggingface.co/datasets/kevykibbz/wind-turbine-scada-data-for-early-fault-detection",
+            "license": "CC BY-SA 4.0 (per HF dataset card)",
+            "downloads": 787,
+            "likes": 6,
+            "tags": [
+              "size_categories:1M<n<10M",
+              "format:csv",
+              "modality:tabular",
+              "modality:text",
+              "library:datasets",
+              "library:pandas",
+              "library:mlcroissant",
+              "library:polars",
+              "arxiv:2404.10320",
+              "region:us"
+            ],
+            "size": "2.0 GB Parquet (660K-2.3M rows, 957 columns)",
+            "sampling_rate": "10-minute intervals",
+            "missingness": "Status-based quality flags; anonymized sensors",
+            "provenance": "Mirror of Fraunhofer IEE 'CARE to Compare' (arXiv:2404.10320, Zenodo 10.5281/zenodo.10958774)",
+            "suitability_verdict": "NOT SUITABLE \u2014 10-min anonymized anomaly detection SCADA; lacks 5-MW blade structural/aeroelastic design physics.",
+            "units": [
+              "time_stamp",
+              "asset_id",
+              "id",
+              "train_test",
+              "status_type_id",
+              "sensor_0..45_{avg,max,min,std}",
+              "power_{2,5,6,17}_{avg,max,min,std}"
+            ]
+          },
+          {
+            "rank": 2,
+            "id": "jason1966/aiwithcagri_wind-turbine-gearbox-anomaly-detection-5year-scada",
+            "url": "https://huggingface.co/datasets/jason1966/aiwithcagri_wind-turbine-gearbox-anomaly-detection-5year-scada",
+            "license": "unknown",
+            "downloads": 88,
+            "likes": 0,
+            "tags": [
+              "license:unknown",
+              "modality:text",
+              "region:us",
+              "kaggle",
+              "energy",
+              "classification",
+              "linear regression",
+              "text",
+              "regression"
+            ],
+            "size": "6.33 MB (2 CSVs)",
+            "sampling_rate": "10-minute intervals (525,600 samples)",
+            "missingness": "Not stated",
+            "provenance": "Mirror of Kaggle aiwithcagri/wind-turbine-gearbox-anomaly-detection-5year-scada",
+            "suitability_verdict": "NOT SUITABLE \u2014 gearbox anomaly mirror, unknown license, no blade aeroelasticity.",
+            "units": [
+              "Gearbox temperatures, 3-axis vibration, pressure, debris (mirrored from Kaggle)"
+            ]
+          },
+          {
+            "rank": 3,
+            "id": "Tejas-Anvekar/wind-turbine-scada-data",
+            "url": "https://huggingface.co/datasets/Tejas-Anvekar/wind-turbine-scada-data",
+            "license": "Not specified (no card/license tags)",
+            "downloads": 189,
+            "likes": 0,
+            "tags": [
+              "region:us"
+            ],
+            "size": "Unknown (no viewer schema/card)",
+            "sampling_rate": "Unknown",
+            "missingness": "Undocumented",
+            "provenance": "Undocumented community repo",
+            "suitability_verdict": "NOT SUITABLE \u2014 undocumented repo with no license or provenance.",
+            "units": [
+              "Undocumented"
+            ]
+          },
+          {
+            "rank": 4,
+            "id": "Chenglipzzc/wind-turbine-scada-data-for-early-fault-detection",
+            "url": "https://huggingface.co/datasets/Chenglipzzc/wind-turbine-scada-data-for-early-fault-detection",
+            "license": "Not tagged in API (CARE to Compare CC BY-SA 4.0 upstream)",
+            "downloads": 469,
+            "likes": 0,
+            "tags": [
+              "size_categories:1M<n<10M",
+              "format:csv",
+              "modality:tabular",
+              "modality:text",
+              "library:datasets",
+              "library:pandas",
+              "library:polars",
+              "library:mlcroissant",
+              "arxiv:2404.10320",
+              "region:us"
+            ],
+            "size": "1M<n<10M CSV",
+            "sampling_rate": "10-minute intervals",
+            "missingness": "Status-based quality flags",
+            "provenance": "Mirror of Fraunhofer IEE 'CARE to Compare' (arXiv:2404.10320)",
+            "suitability_verdict": "NOT SUITABLE \u2014 duplicate mirror of rank 1.",
+            "units": [
+              "Duplicate mirror of CARE to Compare"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "query": "wind gust time series",
+      "kaggle": {
+        "method": "kaggle datasets list --csv",
+        "status": "ok",
+        "returned": 10,
+        "candidates": [
+          {
+            "rank": 1,
+            "id": "shaswotp84/kathmandu-weather-data-20152025",
+            "title": "Kathmandu Weather Data (2015\u20132025)",
+            "url": "https://www.kaggle.com/datasets/shaswotp84/kathmandu-weather-data-20152025",
+            "size": "142619",
+            "last_updated": "2025-07-16 11:01:22.490000",
+            "download_count": "389",
+            "usability_rating": "0.8235294",
+            "size_bytes": 142619,
+            "suitability_verdict": "NOT SUITABLE \u2014 daily/surface city weather data (Kathmandu), not 10-20 Hz wind turbine turbulent gust time series.",
+            "license": "Not specified on platform metadata",
+            "units": "See dataset card / not specified in summary API",
+            "sampling_rate": "Not specified in summary API",
+            "missingness": "Not specified in summary API",
+            "provenance": "Discovered live via kaggle bounded search ('wind gust time series')"
+          },
+          {
+            "rank": 2,
+            "id": "kienngx/hanoi-temperature-in-10-years",
+            "title": "Hanoi temperature in 10 years",
+            "url": "https://www.kaggle.com/datasets/kienngx/hanoi-temperature-in-10-years",
+            "size": "211938",
+            "last_updated": "2025-11-18 10:58:04.793000",
+            "download_count": "96",
+            "usability_rating": "1",
+            "size_bytes": 211938,
+            "suitability_verdict": "NOT SUITABLE \u2014 urban temperature/weather dataset.",
+            "license": "Not specified on platform metadata",
+            "units": "See dataset card / not specified in summary API",
+            "sampling_rate": "Not specified in summary API",
+            "missingness": "Not specified in summary API",
+            "provenance": "Discovered live via kaggle bounded search ('wind gust time series')"
+          },
+          {
+            "rank": 3,
+            "id": "tejal5kunjir/nepal-flood-and-weather-dataset-2023-2026",
+            "title": "Nepal Flood & Weather Dataset 2023-2026 | ML Ready",
+            "url": "https://www.kaggle.com/datasets/tejal5kunjir/nepal-flood-and-weather-dataset-2023-2026",
+            "size": "561368",
+            "last_updated": "2026-09-20 08:12:43.017000",
+            "download_count": "2192",
+            "usability_rating": "1",
+            "size_bytes": 561368,
+            "suitability_verdict": "NOT SUITABLE \u2014 flood/meteorological weather dataset.",
+            "license": "Not specified on platform metadata",
+            "units": "See dataset card / not specified in summary API",
+            "sampling_rate": "Not specified in summary API",
+            "missingness": "Not specified in summary API",
+            "provenance": "Discovered live via kaggle bounded search ('wind gust time series')"
+          },
+          {
+            "rank": 4,
+            "id": "mubashirulhassan00/global-historical-weather-data-95-world-cities",
+            "title": "Global Historical Weather Data \u2014 World Cities",
+            "url": "https://www.kaggle.com/datasets/mubashirulhassan00/global-historical-weather-data-95-world-cities",
+            "size": "3724865",
+            "last_updated": "2026-11-29 10:16:07.320000",
+            "download_count": "156",
+            "usability_rating": "0.88235295",
+            "size_bytes": 3724865,
+            "suitability_verdict": "NOT SUITABLE \u2014 city weather history.",
+            "license": "Not specified on platform metadata",
+            "units": "See dataset card / not specified in summary API",
+            "sampling_rate": "Not specified in summary API",
+            "missingness": "Not specified in summary API",
+            "provenance": "Discovered live via kaggle bounded search ('wind gust time series')"
+          },
+          {
+            "rank": 5,
+            "id": "PROPPG-PPG/hourly-weather-surface-brazil-southeast-region",
+            "title": "Climate Weather Surface of Brazil - Hourly",
+            "url": "https://www.kaggle.com/datasets/PROPPG-PPG/hourly-weather-surface-brazil-southeast-region",
+            "size": "1694025015",
+            "last_updated": "2023-01-29 03:50:05.763000",
+            "download_count": "21651",
+            "usability_rating": "0.9411765",
+            "size_bytes": 1694025015,
+            "suitability_verdict": "NOT SUITABLE \u2014 hourly meteorological surface stations, not sub-second IEC gust inflows.",
+            "license": "Not specified on platform metadata",
+            "units": "See dataset card / not specified in summary API",
+            "sampling_rate": "Not specified in summary API",
+            "missingness": "Not specified in summary API",
+            "provenance": "Discovered live via kaggle bounded search ('wind gust time series')"
+          },
+          {
+            "rank": 6,
+            "id": "jorgeaconde/historical-weather-mexico-stations",
+            "title": "Historical Weather-Mexico Stations",
+            "url": "https://www.kaggle.com/datasets/jorgeaconde/historical-weather-mexico-stations",
+            "size": "12560032",
+            "last_updated": "2026-12-29 11:35:30.873000",
+            "download_count": "418",
+            "usability_rating": "0.9411765",
+            "size_bytes": 13129819,
+            "suitability_verdict": "NOT SUITABLE \u2014 regional weather station history.",
+            "license": "Not specified on platform metadata",
+            "units": "See dataset card / not specified in summary API",
+            "sampling_rate": "Not specified in summary API",
+            "missingness": "Not specified in summary API",
+            "provenance": "Discovered live via kaggle bounded search ('wind gust time series')"
+          },
+          {
+            "rank": 7,
+            "id": "mysarahmadbhat/madrid-daily-weather",
+            "title": "Daily Weather",
+            "url": "https://www.kaggle.com/datasets/mysarahmadbhat/madrid-daily-weather",
+            "size": "148000",
+            "last_updated": "2022-08-27 05:29:40.273000",
+            "download_count": "954",
+            "usability_rating": "1",
+            "size_bytes": 148000,
+            "suitability_verdict": "NOT SUITABLE \u2014 daily city weather.",
+            "license": "Not specified on platform metadata",
+            "units": "See dataset card / not specified in summary API",
+            "sampling_rate": "Not specified in summary API",
+            "missingness": "Not specified in summary API",
+            "provenance": "Discovered live via kaggle bounded search ('wind gust time series')"
+          },
+          {
+            "rank": 8,
+            "id": "ahmddbilall/pakistan-weather",
+            "title": "Pakistan Weather",
+            "url": "https://www.kaggle.com/datasets/ahmddbilall/pakistan-weather",
+            "size": "35542",
+            "last_updated": "2024-06-14 16:48:19.233000",
+            "download_count": "553",
+            "usability_rating": "0.7058824",
+            "size_bytes": 35542,
+            "suitability_verdict": "NOT SUITABLE \u2014 general weather.",
+            "license": "Not specified on platform metadata",
+            "units": "See dataset card / not specified in summary API",
+            "sampling_rate": "Not specified in summary API",
+            "missingness": "Not specified in summary API",
+            "provenance": "Discovered live via kaggle bounded search ('wind gust time series')"
+          },
+          {
+            "rank": 9,
+            "id": "nerdyalgorithm/heathrow-airport-meteostat",
+            "title": "London Heathrow 2023 Weather Data",
+            "url": "https://www.kaggle.com/datasets/nerdyalgorithm/heathrow-airport-meteostat",
+            "size": "6560",
+            "last_updated": "2025-10-29 18:08:23.183000",
+            "download_count": "86",
+            "usability_rating": "0.47058824",
+            "size_bytes": 6560,
+            "suitability_verdict": "NOT SUITABLE \u2014 airport daily/hourly weather.",
+            "license": "Not specified on platform metadata",
+            "units": "See dataset card / not specified in summary API",
+            "sampling_rate": "Not specified in summary API",
+            "missingness": "Not specified in summary API",
+            "provenance": "Discovered live via kaggle bounded search ('wind gust time series')"
+          },
+          {
+            "rank": 10,
+            "id": "guillemservera/global-daily-climate-data",
+            "title": "The Weather Dataset",
+            "url": "https://www.kaggle.com/datasets/guillemservera/global-daily-climate-data",
+            "size": "223125687",
+            "last_updated": "2023-09-03 04:04:45.060000",
+            "download_count": "31832",
+            "usability_rating": "1",
+            "size_bytes": 223125687,
+            "suitability_verdict": "NOT SUITABLE \u2014 daily global climate data.",
+            "license": "Not specified on platform metadata",
+            "units": "See dataset card / not specified in summary API",
+            "sampling_rate": "Not specified in summary API",
+            "missingness": "Not specified in summary API",
+            "provenance": "Discovered live via kaggle bounded search ('wind gust time series')"
+          }
+        ]
+      },
+      "huggingface": {
+        "method": "huggingface_hub.HfApi.list_datasets",
+        "status": "ok",
+        "returned": 0,
+        "candidates": [],
+        "supplementary_broadened_query_wind_gust": [
+          {
+            "id": "electricsheepafrica/africa-mauritius-mean-wind-speed-and-highest-gusts-at-plaisance-aeronautica-541f1ab6",
+            "url": "https://huggingface.co/datasets/electricsheepafrica/africa-mauritius-mean-wind-speed-and-highest-gusts-at-plaisance-aeronautica-541f1ab6",
+            "license": "cc-by-sa-4.0",
+            "size": "17.6 KB (384 rows, 20 columns)",
+            "sampling_rate": "Monthly climatological aggregates (2005-2020)",
+            "provenance": "Mauritius MDPA open meteorological statistics",
+            "suitability_verdict": "NOT SUITABLE \u2014 monthly climatological summary table, not 60-s high-frequency turbine gust time series."
+          },
+          {
+            "id": "electricsheepafrica/africa-mauritius-mean-wind-speed-and-highest-gusts-at-plaisance-aeronautica-18863eee",
+            "url": "https://huggingface.co/datasets/electricsheepafrica/africa-mauritius-mean-wind-speed-and-highest-gusts-at-plaisance-aeronautica-18863eee",
+            "license": "cc-by-sa-4.0",
+            "size": "50 rows",
+            "sampling_rate": "Annual/monthly source table",
+            "provenance": "Mauritius MDPA",
+            "suitability_verdict": "NOT SUITABLE \u2014 50-row climatological summary."
+          },
+          {
+            "id": "privateboss/Continuous_MarsLander_Gusty_Wind",
+            "url": "https://huggingface.co/datasets/privateboss/Continuous_MarsLander_Gusty_Wind",
+            "license": "openmdw-1.1",
+            "size": "10M<n<100M",
+            "sampling_rate": "RL environment rollouts",
+            "provenance": "Synthetic Mars Lander RL simulation",
+            "suitability_verdict": "NOT SUITABLE \u2014 Mars Lander RL environment, irrelevant to IEC wind turbine gusts."
+          }
+        ]
+      }
+    },
+    {
+      "query": "airfoil polars",
+      "kaggle": {
+        "method": "kaggle datasets list --csv",
+        "status": "ok",
+        "returned": 0,
+        "candidates": []
+      },
+      "huggingface": {
+        "method": "huggingface_hub.HfApi.list_datasets",
+        "status": "ok",
+        "returned": 0,
+        "candidates": [],
+        "supplementary_broadened_query_airfoil": [
+          {
+            "id": "IDEALLab/airfoil_v0",
+            "url": "https://huggingface.co/datasets/IDEALLab/airfoil_v0",
+            "license": "cc-by-nc-sa-4.0",
+            "size": "935 rows (train 748 / val 140 / test 47, 6.7 MB Parquet)",
+            "columns_and_units": [
+              "initial_design",
+              "optimal_design",
+              "mach",
+              "reynolds",
+              "cl_target",
+              "area_ratio_min",
+              "area_initial",
+              "cd",
+              "cl",
+              "cl_con_violation",
+              "area_ratio"
+            ],
+            "provenance": "EngiBench toolkit (IDEALLab)",
+            "suitability_verdict": "NOT SUITABLE for NREL 5-MW BEM \u2014 general airfoil shape optimization benchmark (935 rows); lacks full 360-deg Cd/Cl/Cm polar tables for NREL 5-MW DU40/DU35/DU30/DU25/DU21/NACA64 airfoils (which come authoritatively from OpenFAST r-test Airfoils/*.dat)."
+          },
+          {
+            "id": "giovannicatalani/RAE2822_Airfoil_Dataset",
+            "url": "https://huggingface.co/datasets/giovannicatalani/RAE2822_Airfoil_Dataset",
+            "license": "apache-2.0",
+            "size": "No Dataset Viewer splits exposed",
+            "provenance": "Transonic RAE2822 CFD (DOI: 10.1016/j.compfluid.2022.105759)",
+            "suitability_verdict": "NOT SUITABLE \u2014 transonic aerospace RAE2822 CFD, not incompressible wind turbine DU/NACA64 polars."
+          },
+          {
+            "id": "Code-Hugger/airfoil-2dsteady",
+            "url": "https://huggingface.co/datasets/Code-Hugger/airfoil-2dsteady",
+            "license": "apache-2.0",
+            "suitability_verdict": "NOT SUITABLE \u2014 2D steady flow field ML dataset, not NREL 5-MW BEM polar tables."
+          },
+          {
+            "id": "sogeeking/airfoil-flow",
+            "url": "https://huggingface.co/datasets/sogeeking/airfoil-flow",
+            "license": "mit",
+            "suitability_verdict": "NOT SUITABLE \u2014 generic 2D airfoil flow dataset, not NREL 5-MW DU/NACA64 polars."
+          }
+        ]
+      }
+    }
+  ]
+}

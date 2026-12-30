@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "dataset_name": "AeroGrade-DO NREL 5-MW Pilot FEM Dataset (Real CalculiX 2.24)",
+  "solver": "CalculiX ccx 2.24, conformal Medium S6 shell mesh (3,653 elems)",
+  "units": "Strict SI (m, kg, s, N, Pa, Hz, USD, kg CO2e)",
+  "splits": {
+    "train_cal_l1_l3": 72,
+    "holdout_l4_strictly_disjoint": 10,
+    "sanity_l5_parked": 1
+  },
+  "dfm_compliance_pct": 100.0,
+  "nan_or_inf_count": 0,
+  "strict_l4_disjoint": true,
+  "files": {
+    "train_cal_l1_l3.npz": {
+      "bytes": 33684,
+      "sha256": "8749823eba5c93ad309da148246e22b186a7c9e8d35cf38ede68283c08f0f2d7"
+    },
+    "holdout_l4.npz": {
+      "bytes": 8706,
+      "sha256": "f1dd9f5ba4f61d7fa49abf614c013e01b3b8e38692015328d6f9a3c4d5d33fdc"
+    },
+    "sanity_l5.npz": {
+      "bytes": 3509,
+      "sha256": "959e1adf1653f246661343b2fab6c913461b7f2b9347707b4513bd3d5e85e2cd"
+    }
+  },
+  "provenance_disclaimer": "100% physics-solver labels from CalculiX 2.24 + OpenFAST 5-MW polars. Transverse/shear lamina strengths YT/YC/S12 tagged provisional until datasheet lock."
+}

@@ -1,0 +1,23 @@
+# AeroGrade-DO — Reproducible Linux x86_64 Solvers Container (Colima / Docker Fallback)
+# Strictly isolates GPL/LGPL external tools (CalculiX, Gmsh, SONATA) via CLI boundaries.
+FROM --platform=linux/amd64 condaforge/miniforge3:latest
+
+ENV DEBIAN_FRONTEND=noninteractive
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    libgl1 libglu1-mesa libxrender1 libxext6 libsm6 libxcursor1 \
+    ca-certificates git \
+    && rm -rf /var/lib/apt/lists/*
+
+RUN conda create -y -n aerograde_do -c conda-forge \
+    python=3.12 numpy scipy pandas pyyaml jsonschema pydantic \
+    gmsh python-gmsh meshio trimesh \
+    calculix openfast rosco \
+    pytest ruff \
+    && conda clean -afy
+
+SHELL ["conda", "run", "-n", "aerograde_do", "/bin/bash", "-c"]
+RUN which ccx openfast gmsh && ccx -v || true
+
+WORKDIR /workspace
+ENTRYPOINT ["conda", "run", "--no-capture-output", "-n", "aerograde_do"]

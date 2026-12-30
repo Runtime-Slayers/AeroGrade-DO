@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0",
+  "project": "AeroGrade-DO",
+  "phase": "phase_0",
+  "timestamp_utc": "2026-12-30T05:37:40Z",
+  "status": "PASS",
+  "baseline_pdf_intact": true,
+  "checksums_verified": "46/46",
+  "dataset_audit_verdict": "none suitable \u2014 pure physics solvers used",
+  "host_summary": {
+    "os": "macOS 27.3",
+    "arch": "arm64",
+    "cpu": "Apple M3 (8 logical cores)",
+    "ram_gib": 16.0,
+    "disk_free_gib": 183.1
+  },
+  "installed_key_packages": [
+    "huggingface_hub",
+    "kaggle",
+    "lightgbm",
+    "matplotlib",
+    "numpy",
+    "optuna",
+    "pandas",
+    "plotly",
+    "pymupdf",
+    "pypdf",
+    "pytest",
+    "pyyaml",
+    "ruff",
+    "scikit-learn",
+    "scipy",
+    "streamlit",
+    "torch",
+    "xgboost"
+  ],
+  "missing_key_packages": [
+    "ROSCO",
+    "SONATA",
+    "build123d",
+    "gmsh",
+    "mapie",
+    "meshio",
+    "ocp",
+    "openfast",
+    "pymoo",
+    "pyvista",
+    "trimesh"
+  ],
+  "missing_primary_solvers": [
+    "ccx",
+    "openfast",
+    "SONATA",
+    "ROSCO"
+  ],
+  "available_cli": [
+    "colima",
+    "conda",
+    "docker",
+    "gh",
+    "git",
+    "gmsh",
+    "kaggle",
+    "pytest",
+    "ruff",
+    "uv"
+  ],
+  "configs_created": [
+    "conformal_opt.yaml",
+    "lca_factors.yaml",
+    "loads_iec.yaml",
+    "materials_dfm.yaml",
+    "materials_fatigue.yaml",
+    "reference_benchmarks.yaml",
+    "safety_factors.yaml"
+  ],
+  "docs_created": [
+    "FOCUS_AND_NOVELTY_BOUNDARIES.md",
+    "LITERATURE_MATRIX.md",
+    "STATE_OF_THE_ART_SYNTHESIS.md"
+  ],
+  "phase_1_started": false,
+  "github_pushed": false,
+  "kaggle_remote_pushed": false,
+  "next_step_command": "conda create -y -n aerograde_do -c conda-forge python=3.12 openfast calculix rosco gmsh python-gmsh ocp pymoo mapie meshio pyvista trimesh pypdf pymupdf pyyaml pytest ruff numpy scipy pandas scikit-learn xgboost lightgbm optuna matplotlib plotly streamlit huggingface_hub kaggle"
+}

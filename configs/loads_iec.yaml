@@ -1,0 +1,84 @@
+# AeroGrade-DO — IEC-Aligned Design Load Cases (DLC Mapping)
+# Strict split enforcement: L1-L3 (train/cal), L4 (STRICTLY HELD-OUT falsification), L5 (separate sanity test).
+
+schema_version: "1.0"
+unit_system: "SI (m, kg, s, N, Pa, rad)"
+
+standards_context:
+  primary_standards:
+    - "IEC 61400-1:2019+AMD1:2025 CSV (COR1:2026)"
+    - "IEC 61400-5:2020/AMD1:2025"
+    - "DNV-ST-0376 (Apr 2024)"
+    - "IEC PAS 61400-60:2026 (computational model validation)"
+  note: "Clause-level quantitative turbulence/gust parameters are provisional until verified against institutional IEC/DNV PDFs."
+
+turbine_reference:
+  hub_height_m: 90.0
+  rotor_diameter_m: 126.0
+  cut_in_wind_m_s: 3.0
+  rated_wind_m_s: 11.4
+  cut_out_wind_m_s: 25.0
+  rated_rpm: 12.1
+  source: "NREL/TP-500-38060 Table 1-1"
+  status: "verified"
+
+load_cases:
+  L1:
+    role: "train_cal"
+    iec_analog: "DLC 1.1 (normal steady power production, mean rated state)"
+    wind_speed_hub_m_s: 11.4
+    shear_exponent_alpha: 0.20
+    turbulence_intensity: 0.0
+    pitch_deg: 0.0
+    rotor_rpm: 12.1
+    description: "Baseline steady rated wind profile"
+    status: "provisional_literature_range"
+  L2:
+    role: "train_cal"
+    iec_analog: "DLC 1.1/1.2 operational envelope (below-rated, high shear)"
+    wind_speed_hub_m_s: 8.5
+    shear_exponent_alpha: 0.30
+    turbulence_intensity: 0.05
+    pitch_deg: 0.0
+    rotor_rpm: 9.8
+    description: "Below-rated high wind-shear steady/quasi-steady envelope"
+    status: "provisional_literature_range"
+  L3:
+    role: "train_cal"
+    iec_analog: "DLC 1.1/1.2 above-rated pitch-regulated steady state"
+    wind_speed_hub_m_s: 22.0
+    shear_exponent_alpha: 0.14
+    turbulence_intensity: 0.0
+    pitch_deg: 19.9
+    rotor_rpm: 12.1
+    description: "Above-rated pitch-regulated wind profile near cut-out"
+    status: "provisional_literature_range"
+  L4:
+    role: "held_out_ood_falsification"
+    allow_in_training: false
+    allow_in_tuning: false
+    allow_in_scaling: false
+    iec_analog: "DLC 1.3 (ETM) / DLC 1.5 (EWS) / EOG-inspired coherent gust + inverted shear"
+    wind_speed_hub_m_s: 18.0
+    gust_duration_s: 60.0
+    shear_exponent_alpha: -0.15
+    turbulence_intensity: 0.16
+    spectrum_model: "Kaimal_synthetic_placeholder"
+    description: "STRICTLY HELD-OUT extreme turbulent / inverted-shear gust load shape"
+    status: "provisional_literature_range"
+  L5:
+    role: "parked_sanity_check_separate"
+    allow_in_training: false
+    allow_in_tuning: false
+    allow_in_scaling: false
+    iec_analog: "DLC 6.1 (parked 50-yr extreme wind EWM)"
+    wind_speed_hub_m_s: 50.0
+    rotor_rpm: 0.0
+    pitch_deg: 90.0
+    description: "Optional parked storm sanity stress check; reported separately, never leaked into training"
+    status: "provisional_literature_range"
+
+ood_multiplier_sweep:
+  multipliers: [0.5, 1.0, 1.25, 1.5, 2.0]
+  inverted_shear_check: true
+  status: "provisional_literature_range"

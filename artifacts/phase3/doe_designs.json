@@ -1,0 +1,800 @@
+{
+  "schema_version": "1.0",
+  "seed": 42,
+  "count": 24,
+  "all_dfm_ok": true,
+  "designs": [
+    {
+      "design_id": "D000_BASE",
+      "t_m": [
+        0.08,
+        0.068,
+        0.055,
+        0.038,
+        0.02
+      ],
+      "phi": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rho_c_kg_m3": [
+        200.0,
+        200.0,
+        200.0,
+        200.0,
+        200.0
+      ],
+      "dfm_ok": true,
+      "blade_mass_kg": 51006.8,
+      "rotor_J_kg_m2": 117978380.2,
+      "single_blade_I_hub_kg_m2": 39287484.7,
+      "material_cost_USD": 255590.57,
+      "embodied_co2e_kg": 202867.81,
+      "eg_mass_kg": 16723.7,
+      "cf_mass_kg": 0.0,
+      "core_mass_kg": 23657.3
+    },
+    {
+      "design_id": "D001",
+      "t_m": [
+        0.03384,
+        0.03384,
+        0.03384,
+        0.03384,
+        0.00846
+      ],
+      "phi": [
+        0.609,
+        0.482,
+        0.892,
+        0.562,
+        0.298
+      ],
+      "rho_c_kg_m3": [
+        200.0,
+        200.0,
+        130.0,
+        60.0,
+        80.0
+      ],
+      "dfm_ok": true,
+      "blade_mass_kg": 36502.77,
+      "rotor_J_kg_m2": 72665191.9,
+      "single_blade_I_hub_kg_m2": 24183088.6,
+      "material_cost_USD": 328181.41,
+      "embodied_co2e_kg": 406758.59,
+      "eg_mass_kg": 3422.8,
+      "cf_mass_kg": 3878.1,
+      "core_mass_kg": 18576.1
+    },
+    {
+      "design_id": "D002",
+      "t_m": [
+        0.06157,
+        0.06157,
+        0.04277,
+        0.0282,
+        0.0188
+      ],
+      "phi": [
+        0.51,
+        0.77,
+        0.246,
+        0.175,
+        0.361
+      ],
+      "rho_c_kg_m3": [
+        100.0,
+        160.0,
+        130.0,
+        80.0,
+        130.0
+      ],
+      "dfm_ok": true,
+      "blade_mass_kg": 36339.12,
+      "rotor_J_kg_m2": 82519487.1,
+      "single_blade_I_hub_kg_m2": 27467853.7,
+      "material_cost_USD": 306817.95,
+      "embodied_co2e_kg": 410345.45,
+      "eg_mass_kg": 7137.9,
+      "cf_mass_kg": 4105.7,
+      "core_mass_kg": 14469.7
+    },
+    {
+      "design_id": "D003",
+      "t_m": [
+        0.03948,
+        0.03948,
+        0.03948,
+        0.03948,
+        0.02914
+      ],
+      "phi": [
+        0.636,
+        0.643,
+        0.552,
+        0.818,
+        0.962
+      ],
+      "rho_c_kg_m3": [
+        200.0,
+        200.0,
+        160.0,
+        200.0,
+        200.0
+      ],
+      "dfm_ok": true,
+      "blade_mass_kg": 41842.94,
+      "rotor_J_kg_m2": 101764466.3,
+      "single_blade_I_hub_kg_m2": 33882846.8,
+      "material_cost_USD": 400830.79,
+      "embodied_co2e_kg": 503764.56,
+      "eg_mass_kg": 3748.0,
+      "cf_mass_kg": 4992.6,
+      "core_mass_kg": 22476.5
+    },
+    {
+      "design_id": "D004",
+      "t_m": [
+        0.08836,
+        0.03901,
+        0.03901,
+        0.01692,
+        0.0094
+      ],
+      "phi": [
+        0.306,
+        0.167,
+        0.428,
+        0.314,
+        0.413
+      ],
+      "rho_c_kg_m3": [
+        60.0,
+        80.0,
+        100.0,
+        60.0,
+        80.0
+      ],
+      "dfm_ok": true,
+      "blade_mass_kg": 30306.25,
+      "rotor_J_kg_m2": 64388463.7,
+      "single_blade_I_hub_kg_m2": 21424179.2,
+      "material_cost_USD": 200983.93,
+      "embodied_co2e_kg": 265728.51,
+      "eg_mass_kg": 8301.9,
+      "cf_mass_kg": 2354.6,
+      "core_mass_kg": 9024.0
+    },
+    {
+      "design_id": "D005",
+      "t_m": [
+        0.07473,
+        0.05076,
+        0.02632,
+        0.02632,
+        0.02115
+      ],
+      "phi": [
+        0.93,
+        0.427,
+        0.951,
+        0.566,
+        0.653
+      ],
+      "rho_c_kg_m3": [
+        130.0,
+        130.0,
+        60.0,
+        100.0,
+        130.0
+      ],
+      "dfm_ok": true,
+      "blade_mass_kg": 32319.33,
+      "rotor_J_kg_m2": 70617849.3,
+      "single_blade_I_hub_kg_m2": 23500641.1,
+      "material_cost_USD": 334170.61,
+      "embodied_co2e_kg": 484245.08,
+      "eg_mass_kg": 3467.4,
+      "cf_mass_kg": 5457.7,
+      "core_mass_kg": 12768.4
+    },
+    {
+      "design_id": "D006",
+      "t_m": [
+        0.04794,
+        0.04794,
+        0.04183,
+        0.02397,
+        0.01645
+      ],
+      "phi": [
+        0.392,
+        0.333,
+        0.678,
+        0.371,
+        0.55
+      ],
+      "rho_c_kg_m3": [
+        60.0,
+        130.0,
+        130.0,
+        130.0,
+        100.0
+      ],
+      "dfm_ok": true,
+      "blade_mass_kg": 33084.78,
+      "rotor_J_kg_m2": 80830636.6,
+      "single_blade_I_hub_kg_m2": 26904903.5,
+      "material_cost_USD": 266630.33,
+      "embodied_co2e_kg": 350099.77,
+      "eg_mass_kg": 6163.9,
+      "cf_mass_kg": 3375.8,
+      "core_mass_kg": 12919.3
+    },
+    {
+      "design_id": "D007",
+      "t_m": [
+        0.1175,
+        0.03948,
+        0.03948,
+        0.02632,
+        0.00611
+      ],
+      "phi": [
+        0.989,
+        0.801,
+        0.354,
+        0.753,
+        0.97
+      ],
+      "rho_c_kg_m3": [
+        160.0,
+        80.0,
+        130.0,
+        60.0,
+        100.0
+      ],
+      "dfm_ok": true,
+      "blade_mass_kg": 34099.35,
+      "rotor_J_kg_m2": 68598440.1,
+      "single_blade_I_hub_kg_m2": 22827504.7,
+      "material_cost_USD": 390721.06,
+      "embodied_co2e_kg": 588024.38,
+      "eg_mass_kg": 3195.7,
+      "cf_mass_kg": 6949.0,
+      "core_mass_kg": 13328.9
+    },
+    {
+      "design_id": "D008",
+      "t_m": [
+        0.06486,
+        0.02585,
+        0.02585,
+        0.02585,
+        0.02585
+      ],
+      "phi": [
+        0.489,
+        0.919,
+        0.464,
+        0.991,
+        0.612
+      ],
+      "rho_c_kg_m3": [
+        130.0,
+        200.0,
+        130.0,
+        160.0,
+        160.0
+      ],
+      "dfm_ok": true,
+      "blade_mass_kg": 36399.57,
+      "rotor_J_kg_m2": 85163441.2,
+      "single_blade_I_hub_kg_m2": 28349171.7,
+      "material_cost_USD": 335079.83,
+      "embodied_co2e_kg": 422580.84,
+      "eg_mass_kg": 3272.6,
+      "cf_mass_kg": 4131.8,
+      "core_mass_kg": 18369.4
+    },
+    {
+      "design_id": "D009",
+      "t_m": [
+        0.11421,
+        0.03243,
+        0.03243,
+        0.03008,
+        0.01692
+      ],
+      "phi": [
+        0.876,
+        0.556,
+        0.102,
+        0.276,
+        0.795
+      ],
+      "rho_c_kg_m3": [
+        200.0,
+        160.0,
+        100.0,
+        100.0,
+        160.0
+      ],
+      "dfm_ok": true,
+      "blade_mass_kg": 38640.93,
+      "rotor_J_kg_m2": 80289338.1,
+      "single_blade_I_hub_kg_m2": 26724470.7,
+      "material_cost_USD": 355888.27,
+      "embodied_co2e_kg": 473059.81,
+      "eg_mass_kg": 5755.8,
+      "cf_mass_kg": 4854.1,
+      "core_mass_kg": 17405.3
+    },
+    {
+      "design_id": "D010",
+      "t_m": [
+        0.07285,
+        0.07285,
+        0.03854,
+        0.02068,
+        0.01175
+      ],
+      "phi": [
+        0.791,
+        0.945,
+        0.852,
+        0.282,
+        0.181
+      ],
+      "rho_c_kg_m3": [
+        160.0,
+        100.0,
+        130.0,
+        200.0,
+        160.0
+      ],
+      "dfm_ok": true,
+      "blade_mass_kg": 37287.48,
+      "rotor_J_kg_m2": 88644481.2,
+      "single_blade_I_hub_kg_m2": 29509518.4,
+      "material_cost_USD": 424426.94,
+      "embodied_co2e_kg": 614768.48,
+      "eg_mass_kg": 2800.4,
+      "cf_mass_kg": 7093.9,
+      "core_mass_kg": 16767.4
+    },
+    {
+      "design_id": "D011",
+      "t_m": [
+        0.10998,
+        0.0846,
+        0.07755,
+        0.04136,
+        0.02444
+      ],
+      "phi": [
+        0.29,
+        0.842,
+        0.962,
+        0.459,
+        0.291
+      ],
+      "rho_c_kg_m3": [
+        200.0,
+        130.0,
+        160.0,
+        100.0,
+        100.0
+      ],
+      "dfm_ok": true,
+      "blade_mass_kg": 44963.79,
+      "rotor_J_kg_m2": 94378091.3,
+      "single_blade_I_hub_kg_m2": 31420721.8,
+      "material_cost_USD": 514920.71,
+      "embodied_co2e_kg": 775922.1,
+      "eg_mass_kg": 7194.2,
+      "cf_mass_kg": 9207.1,
+      "core_mass_kg": 17936.6
+    },
+    {
+      "design_id": "D012",
+      "t_m": [
+        0.05734,
+        0.05734,
+        0.05734,
+        0.02679,
+        0.02679
+      ],
+      "phi": [
+        0.624,
+        0.525,
+        0.499,
+        0.667,
+        0.435
+      ],
+      "rho_c_kg_m3": [
+        80.0,
+        80.0,
+        80.0,
+        80.0,
+        60.0
+      ],
+      "dfm_ok": true,
+      "blade_mass_kg": 31506.48,
+      "rotor_J_kg_m2": 74042250.1,
+      "single_blade_I_hub_kg_m2": 24642108.0,
+      "material_cost_USD": 294943.76,
+      "embodied_co2e_kg": 445178.46,
+      "eg_mass_kg": 6467.6,
+      "cf_mass_kg": 5030.7,
+      "core_mass_kg": 9382.3
+    },
+    {
+      "design_id": "D013",
+      "t_m": [
+        0.03431,
+        0.03431,
+        0.02538,
+        0.02538,
+        0.01833
+      ],
+      "phi": [
+        0.749,
+        0.906,
+        0.804,
+        0.34,
+        0.77
+      ],
+      "rho_c_kg_m3": [
+        130.0,
+        80.0,
+        80.0,
+        130.0,
+        100.0
+      ],
+      "dfm_ok": true,
+      "blade_mass_kg": 29034.7,
+      "rotor_J_kg_m2": 71695500.2,
+      "single_blade_I_hub_kg_m2": 23859858.1,
+      "material_cost_USD": 274426.01,
+      "embodied_co2e_kg": 375815.19,
+      "eg_mass_kg": 2334.5,
+      "cf_mass_kg": 3957.5,
+      "core_mass_kg": 12116.9
+    },
+    {
+      "design_id": "D014",
+      "t_m": [
+        0.10434,
+        0.04418,
+        0.04418,
+        0.02726,
+        0.01504
+      ],
+      "phi": [
+        0.304,
+        0.618,
+        0.277,
+        0.899,
+        0.596
+      ],
+      "rho_c_kg_m3": [
+        160.0,
+        100.0,
+        160.0,
+        130.0,
+        80.0
+      ],
+      "dfm_ok": true,
+      "blade_mass_kg": 38789.2,
+      "rotor_J_kg_m2": 82363158.5,
+      "single_blade_I_hub_kg_m2": 27415744.2,
+      "material_cost_USD": 323164.48,
+      "embodied_co2e_kg": 423756.56,
+      "eg_mass_kg": 7947.8,
+      "cf_mass_kg": 4150.7,
+      "core_mass_kg": 16064.9
+    },
+    {
+      "design_id": "D015",
+      "t_m": [
+        0.09259,
+        0.09212,
+        0.02585,
+        0.02585,
+        0.01128
+      ],
+      "phi": [
+        0.004,
+        0.343,
+        0.226,
+        0.654,
+        0.787
+      ],
+      "rho_c_kg_m3": [
+        160.0,
+        80.0,
+        80.0,
+        60.0,
+        100.0
+      ],
+      "dfm_ok": true,
+      "blade_mass_kg": 36630.69,
+      "rotor_J_kg_m2": 66643994.7,
+      "single_blade_I_hub_kg_m2": 22176022.9,
+      "material_cost_USD": 240572.41,
+      "embodied_co2e_kg": 309473.75,
+      "eg_mass_kg": 11490.0,
+      "cf_mass_kg": 2662.0,
+      "core_mass_kg": 11852.9
+    },
+    {
+      "design_id": "D016",
+      "t_m": [
+        0.05734,
+        0.05734,
+        0.03055,
+        0.03055,
+        0.02115
+      ],
+      "phi": [
+        0.805,
+        0.719,
+        0.42,
+        0.857,
+        0.987
+      ],
+      "rho_c_kg_m3": [
+        200.0,
+        160.0,
+        130.0,
+        60.0,
+        130.0
+      ],
+      "dfm_ok": true,
+      "blade_mass_kg": 37160.79,
+      "rotor_J_kg_m2": 74293895.2,
+      "single_blade_I_hub_kg_m2": 24725989.7,
+      "material_cost_USD": 377812.09,
+      "embodied_co2e_kg": 516092.64,
+      "eg_mass_kg": 3522.1,
+      "cf_mass_kg": 5566.1,
+      "core_mass_kg": 17446.8
+    },
+    {
+      "design_id": "D017",
+      "t_m": [
+        0.07708,
+        0.06627,
+        0.06251,
+        0.04747,
+        0.02867
+      ],
+      "phi": [
+        0.331,
+        0.126,
+        0.611,
+        0.271,
+        0.533
+      ],
+      "rho_c_kg_m3": [
+        80.0,
+        80.0,
+        130.0,
+        160.0,
+        160.0
+      ],
+      "dfm_ok": true,
+      "blade_mass_kg": 38953.3,
+      "rotor_J_kg_m2": 103021166.6,
+      "single_blade_I_hub_kg_m2": 34301746.9,
+      "material_cost_USD": 295860.34,
+      "embodied_co2e_kg": 407317.09,
+      "eg_mass_kg": 11590.0,
+      "cf_mass_kg": 4029.8,
+      "core_mass_kg": 12707.8
+    },
+    {
+      "design_id": "D018",
+      "t_m": [
+        0.07285,
+        0.0329,
+        0.0329,
+        0.0329,
+        0.01457
+      ],
+      "phi": [
+        0.595,
+        0.811,
+        0.808,
+        0.225,
+        0.741
+      ],
+      "rho_c_kg_m3": [
+        60.0,
+        130.0,
+        80.0,
+        130.0,
+        100.0
+      ],
+      "dfm_ok": true,
+      "blade_mass_kg": 30935.77,
+      "rotor_J_kg_m2": 77065496.3,
+      "single_blade_I_hub_kg_m2": 25649856.8,
+      "material_cost_USD": 292291.21,
+      "embodied_co2e_kg": 417462.19,
+      "eg_mass_kg": 4320.3,
+      "cf_mass_kg": 4546.4,
+      "core_mass_kg": 11443.3
+    },
+    {
+      "design_id": "D019",
+      "t_m": [
+        0.03666,
+        0.03666,
+        0.03666,
+        0.03525,
+        0.0235
+      ],
+      "phi": [
+        0.495,
+        0.374,
+        0.361,
+        0.297,
+        0.428
+      ],
+      "rho_c_kg_m3": [
+        100.0,
+        160.0,
+        100.0,
+        80.0,
+        130.0
+      ],
+      "dfm_ok": true,
+      "blade_mass_kg": 33342.37,
+      "rotor_J_kg_m2": 80539937.7,
+      "single_blade_I_hub_kg_m2": 26808003.9,
+      "material_cost_USD": 243665.44,
+      "embodied_co2e_kg": 297716.57,
+      "eg_mass_kg": 6592.7,
+      "cf_mass_kg": 2539.8,
+      "core_mass_kg": 13584.1
+    },
+    {
+      "design_id": "D020",
+      "t_m": [
+        0.07802,
+        0.05311,
+        0.02115,
+        0.01457,
+        0.01222
+      ],
+      "phi": [
+        0.995,
+        0.476,
+        0.438,
+        0.463,
+        0.037
+      ],
+      "rho_c_kg_m3": [
+        80.0,
+        100.0,
+        100.0,
+        130.0,
+        60.0
+      ],
+      "dfm_ok": true,
+      "blade_mass_kg": 30533.84,
+      "rotor_J_kg_m2": 68836275.7,
+      "single_blade_I_hub_kg_m2": 22906783.2,
+      "material_cost_USD": 290644.01,
+      "embodied_co2e_kg": 413305.88,
+      "eg_mass_kg": 3871.3,
+      "cf_mass_kg": 4494.6,
+      "core_mass_kg": 11542.2
+    },
+    {
+      "design_id": "D021",
+      "t_m": [
+        0.09024,
+        0.03384,
+        0.03008,
+        0.0235,
+        0.0235
+      ],
+      "phi": [
+        0.713,
+        0.301,
+        0.583,
+        0.071,
+        0.483
+      ],
+      "rho_c_kg_m3": [
+        200.0,
+        130.0,
+        100.0,
+        80.0,
+        100.0
+      ],
+      "dfm_ok": true,
+      "blade_mass_kg": 36071.34,
+      "rotor_J_kg_m2": 73216476.0,
+      "single_blade_I_hub_kg_m2": 24366850.0,
+      "material_cost_USD": 303863.88,
+      "embodied_co2e_kg": 389942.31,
+      "eg_mass_kg": 5890.9,
+      "cf_mass_kg": 3750.8,
+      "core_mass_kg": 15803.8
+    },
+    {
+      "design_id": "D022",
+      "t_m": [
+        0.10293,
+        0.0799,
+        0.05875,
+        0.03901,
+        0.02115
+      ],
+      "phi": [
+        0.979,
+        0.519,
+        0.922,
+        0.327,
+        0.167
+      ],
+      "rho_c_kg_m3": [
+        130.0,
+        200.0,
+        130.0,
+        160.0,
+        80.0
+      ],
+      "dfm_ok": true,
+      "blade_mass_kg": 42878.54,
+      "rotor_J_kg_m2": 96681187.2,
+      "single_blade_I_hub_kg_m2": 32188420.4,
+      "material_cost_USD": 494585.72,
+      "embodied_co2e_kg": 735732.21,
+      "eg_mass_kg": 5535.3,
+      "cf_mass_kg": 8670.4,
+      "core_mass_kg": 18047.1
+    },
+    {
+      "design_id": "D023",
+      "t_m": [
+        0.03854,
+        0.03008,
+        0.03008,
+        0.01739,
+        0.01739
+      ],
+      "phi": [
+        0.941,
+        0.605,
+        0.6,
+        0.628,
+        0.398
+      ],
+      "rho_c_kg_m3": [
+        80.0,
+        60.0,
+        60.0,
+        130.0,
+        80.0
+      ],
+      "dfm_ok": true,
+      "blade_mass_kg": 25985.84,
+      "rotor_J_kg_m2": 66397387.5,
+      "single_blade_I_hub_kg_m2": 22093820.5,
+      "material_cost_USD": 235544.51,
+      "embodied_co2e_kg": 334109.93,
+      "eg_mass_kg": 2687.4,
+      "cf_mass_kg": 3561.4,
+      "core_mass_kg": 9111.2
+    }
+  ]
+}

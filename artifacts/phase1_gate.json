@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "project": "AeroGrade-DO",
+  "phase": "phase_1",
+  "status": "PASS",
+  "baseline_pdf_intact": true,
+  "cad_all_valid": true,
+  "cad_span_m": 61.5,
+  "mesh_all_pass": true,
+  "mesh_elements": {
+    "coarse": 1937,
+    "medium": 3653,
+    "fine": 7773
+  },
+  "mesh_min_sicn": {
+    "coarse": 0.11309,
+    "medium": 0.22371,
+    "fine": 0.32825
+  },
+  "mesh_connected_components": {
+    "coarse": 1,
+    "medium": 1,
+    "fine": 1
+  },
+  "gci_status": "PASS",
+  "solver_backend": "native_ccx",
+  "gci_tip_deflection": {
+    "r21": 1.45949,
+    "r32": 1.36867,
+    "p": 3.46029,
+    "phi_ext": 5.4318744,
+    "e_a21_pct": 0.6772,
+    "gci_fine_pct": 0.3136,
+    "gci_medium_pct": 1.168,
+    "asymptotic_ratio": 1.00682,
+    "convergence_type": "monotonic"
+  },
+  "gci_freq1_flap": {
+    "r21": 1.45949,
+    "r32": 1.36867,
+    "p": 3.44549,
+    "phi_ext": 0.6038257,
+    "e_a21_pct": 0.4183,
+    "gci_fine_pct": 0.1952,
+    "gci_medium_pct": 0.7151,
+    "asymptotic_ratio": 0.99583,
+    "convergence_type": "monotonic"
+  },
+  "ccx_native": true,
+  "phase_2_started": false
+}

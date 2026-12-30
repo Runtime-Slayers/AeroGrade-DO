@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>AeroGrade-DO — Offline Interactive Blade & Pareto Showcase</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; margin: 0; background: #0f172a; color: #e2e8f0; }
+  header { padding: 18px 28px; background: #1e293b; border-bottom: 1px solid #334155; }
+  main { max-width: 1180px; margin: 24px auto; padding: 0 20px; display: grid; gap: 18px; grid-template-columns: 1fr 1fr; }
+  .card { background: #1e293b; border: 1px solid #334155; border-radius: 10px; padding: 16px; }
+  .full { grid-column: 1 / -1; }
+  h1 { margin: 0; font-size: 20px; }
+  h2 { margin: 0 0 10px 0; font-size: 15px; color: #38bdf8; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th, td { padding: 6px 8px; border-bottom: 1px solid #334155; text-align: left; }
+  .kpi { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 8px; }
+  .pill { background: #0f172a; border: 1px solid #38bdf8; border-radius: 8px; padding: 8px 14px; font-size: 13px; }
+  img { width: 100%; border-radius: 6px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>AeroGrade-DO — NREL 5-MW (61.5 m) Variable-Density Blade Showcase (Offline)</h1>
+  <div class="kpi">
+    <div class="pill">Baseline Mass: <b>17868.51 kg</b></div>
+    <div class="pill">Winner Mass: <b>11678.41 kg (+34.64%)</b></div>
+    <div class="pill">ccx Tip U_y: <b>2.489081 m</b></div>
+    <div class="pill">ccx Tsai-Wu: <b>0.792053</b></div>
+    <div class="pill">FSI Residual: <b>0.000679</b></div>
+    <div class="pill">Truth Safe: <b>True</b></div>
+  </div>
+</header>
+<main>
+  <div class="card"><h2>CAD-01..04 Overview (NREL 5-MW, 61.5 m)</h2><img src="../artifacts/figures/phase1/cad_01_to_04_overview.png" /></div>
+  <div class="card"><h2>Conformal Mesh & ASME V&V 20 GCI</h2><img src="../artifacts/figures/phase1/mesh_quality_and_gci.png" /></div>
+  <div class="card"><h2>Two-Way FSI & Closed-Loop 60 s Gust</h2><img src="../artifacts/figures/phase6_8/fsi_convergence_and_gust.png" /></div>
+  <div class="card"><h2>Pareto Co-Design & Embodied Carbon LCA</h2><img src="../artifacts/figures/phase6_8/pareto_3d_and_lca.png" /></div>
+  <div class="card full"><h2>Constraint-Switching Phase Map</h2><img src="../artifacts/figures/phase6_8/constraint_switching_phase_map.png" /></div>
+  <div class="card full">
+    <h2>Winner Design Metadata (Zero External CDN — 100% Offline)</h2>
+    <table>
+      <tr><th>Zone</th><th>t_i (m)</th><th>phi_i (carbon frac.)</th><th>rho_c,i (kg/m³)</th></tr>
+      <tr><td>Z1</td><td>0.0647</td><td>0.447</td><td>81.4</td></tr><tr><td>Z2</td><td>0.02625</td><td>0.979</td><td>77.0</td></tr><tr><td>Z3</td><td>0.02023</td><td>0.645</td><td>156.5</td></tr><tr><td>Z4</td><td>0.01221</td><td>0.344</td><td>77.9</td></tr><tr><td>Z5</td><td>0.00736</td><td>0.14</td><td>81.2</td></tr>
+    </table>
+    <p style="font-size:12px;color:#94a3b8">GLB 3D assets exported under <code>artifacts/cad/*.glb</code> for local WebGL inspection. Software-only academic study.</p>
+  </div>
+</main>
+</body>
+</html>

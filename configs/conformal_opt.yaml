@@ -1,0 +1,63 @@
+# AeroGrade-DO — Conformal UQ, Active Sampling, Optimization & Kaggle Offload Defaults
+
+schema_version: "1.0"
+random_seed: 42
+multi_seed_list: [42, 101, 202, 303, 404]
+
+conformal_uq:
+  alpha: 0.10 # 90% nominal coverage (1 - alpha)
+  methods:
+    - "split_conformal"
+    - "locally_weighted_conformal"
+    - "covariate_shift_weighted_conformal"
+  shift_diagnostics:
+    metrics: ["wasserstein_1d", "density_ratio_ess"]
+    ess_warning_threshold_fraction: 0.25
+  scoring_metrics:
+    - "marginal_coverage"
+    - "conditional_coverage_mass_quartile"
+    - "conditional_coverage_load_case"
+    - "mean_interval_width"
+    - "median_interval_width"
+    - "winkler_score"
+    - "pinball_loss"
+  constrained_targets:
+    - "tsai_wu_index"
+    - "tip_deflection_m"
+    - "buckling_load_factor"
+    - "freq_1p_3p_clearance_Hz"
+
+active_sampling:
+  initial_pilot_runs: 24
+  uncertainty_band_trigger: "straddles_feasibility_boundary"
+  acquisition_batch_size: 8
+  max_fem_budget: 160
+
+optimization:
+  algorithm: "NSGA2"
+  library: "pymoo"
+  objectives:
+    - "total_blade_mass_kg"
+    - "material_cost_USD"
+    - "gust_rms_speed_error_rad_s"
+  optional_eco_objective: "embodied_co2e_kg"
+  population_size: 80
+  n_generations: 120
+  constraints:
+    tsai_wu_upper_limit: 1.0
+    tip_deflection_limit_m: 6.5 # provisional clearance check; update from tower clearance geometry
+    buckling_factor_min: 1.40
+    harmonic_clearance_fraction: 0.10
+
+sobol_sensitivity:
+  n_base_samples: 2048
+  calc_second_order: false
+  compute_target: "kaggle_t4x2_offline"
+
+kaggle_offload:
+  accelerator: "GPU T4 x2"
+  mode: "offline_server_ready"
+  do_not_wait_for_remote_output: true
+  consolidate_scripts_per_job: true
+  local_smoke_test_epochs: 2
+  latency_sla_p95_ms: 5.0

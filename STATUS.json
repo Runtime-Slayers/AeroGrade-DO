@@ -1,0 +1,38 @@
+{
+  "project": "AeroGrade-DO",
+  "current_phase": "phase_8_github_release",
+  "phase_status": "PASS",
+  "next_phase": "configure_pypi_trusted_publisher_and_ci",
+  "waiting_for_user_approval": false,
+  "updated_at_utc": "2026-12-30T07:45:28Z",
+  "checkpoints": {
+    "baseline_pdf_intact": true,
+    "reference_files_checksummed": 46,
+    "dataset_discovery_verdict": "none suitable \u2014 pure physics solvers used",
+    "research_audit_docs_complete": true,
+    "starter_configs_complete": true,
+    "native_solvers_missing_on_host": [
+      "ccx",
+      "openfast",
+      "SONATA",
+      "ROSCO",
+      "build123d"
+    ],
+    "phase_1_started": false,
+    "github_pushed": true,
+    "github_repo": "https://github.com/Runtime-Slayers/AeroGrade-DO",
+    "kaggle_remote_pushed": true,
+    "kaggle_dataset_slug": "saranboddu/aerograde-do-nrel5mw-pilot",
+    "kaggle_kernel_slug": "saranboddu/aerograde-do-dual-operator-t4x2",
+    "kaggle_kernel_url": "https://www.kaggle.com/code/saranboddu/aerograde-do-dual-operator-t4x2",
+    "kaggle_accelerator": "NvidiaTeslaT4",
+    "kaggle_offline": true,
+    "phase_1_status": "PASS",
+    "phase_2_started": false,
+    "phase_2_status": "PASS",
+    "phase_3_started": false,
+    "phase_3_status": "PASS",
+    "kaggle_bundle_ready": true,
+    "phases_6_8_local_status": "PASS"
+  }
+}

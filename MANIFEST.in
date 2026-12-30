@@ -1,0 +1,5 @@
+include LICENSE README.md SECURITY.md CITATION.cff codemeta.json
+recursive-include aerograde_do py.typed *.py
+recursive-include configs *.yaml
+recursive-include requirements *.txt
+global-exclude __pycache__ *.py[cod] .DS_Store .env *.key *.pem kaggle.json

@@ -1,0 +1,291 @@
+# AeroGrade-DO Reference Benchmarks (Strict SI Units: m, kg, s, N, Pa, rad)
+# Every value carries explicit `source` and `status`:
+#   verified                    -> extracted directly from local checksummed PDF/OpenFAST file
+#   provisional_literature_range -> literature range, unverified paywalled source, or secondary search summary
+#   null                        -> requires institutional/datasheet verification before Phase 2+
+
+schema_version: "1.0"
+unit_system: "SI (m, kg, s, N, Pa, rad)"
+
+nrel_5mw_baseline:
+  rated_power_W:
+    value: 5000000.0
+    source: "NREL/TP-500-38060 Table 1-1 (data/nrel_5mw/NREL_TP-500-38060.pdf)"
+    status: "verified"
+  rotor_diameter_m:
+    value: 126.0
+    source: "NREL/TP-500-38060 Table 1-1"
+    status: "verified"
+  hub_diameter_m:
+    value: 3.0
+    source: "NREL/TP-500-38060 Table 1-1"
+    status: "verified"
+  hub_radius_m:
+    value: 1.5
+    source: "OpenFAST r-test NRELOffshrBsline5MW_Onshore_ElastoDyn.dat (HubRad)"
+    status: "verified"
+  tip_radius_m:
+    value: 63.0
+    source: "OpenFAST r-test NRELOffshrBsline5MW_Onshore_ElastoDyn.dat (TipRad)"
+    status: "verified"
+  blade_length_m:
+    value: 61.5
+    source: "NREL/TP-500-38060 Table 2-2"
+    status: "verified"
+  hub_height_m:
+    value: 90.0
+    source: "NREL/TP-500-38060 Table 1-1"
+    status: "verified"
+  tower_height_m:
+    value: 87.6
+    source: "OpenFAST r-test NRELOffshrBsline5MW_Onshore_ElastoDyn.dat (TowerHt)"
+    status: "verified"
+  overhang_m:
+    value: 5.0
+    source: "NREL/TP-500-38060 Table 1-1 (ElastoDyn OverHang = -5.0191 m along shaft)"
+    status: "verified"
+  shaft_tilt_rad:
+    value: 0.0872664626
+    notes: "5.0 deg"
+    source: "NREL/TP-500-38060 Table 1-1"
+    status: "verified"
+  precone_rad:
+    value: 0.0436332313
+    notes: "2.5 deg (ElastoDyn PreCone = -2.5 deg)"
+    source: "NREL/TP-500-38060 Table 1-1"
+    status: "verified"
+  cut_in_wind_speed_m_s:
+    value: 3.0
+    source: "NREL/TP-500-38060 Table 1-1"
+    status: "verified"
+  rated_wind_speed_m_s:
+    value: 11.4
+    source: "NREL/TP-500-38060 Table 1-1"
+    status: "verified"
+  cut_out_wind_speed_m_s:
+    value: 25.0
+    source: "NREL/TP-500-38060 Table 1-1"
+    status: "verified"
+  cut_in_rotor_speed_rad_s:
+    value: 0.7225663103
+    notes: "6.9 rpm"
+    source: "NREL/TP-500-38060 Table 1-1"
+    status: "verified"
+  rated_rotor_speed_rad_s:
+    value: 1.2671090369
+    notes: "12.1 rpm"
+    source: "NREL/TP-500-38060 Table 1-1"
+    status: "verified"
+  rated_tip_speed_m_s:
+    value: 80.0
+    source: "NREL/TP-500-38060 Table 1-1"
+    status: "verified"
+  blade_mass_kg:
+    value: 17740.0
+    notes: "Integrated overall blade mass (mass scaling factor 4.536%)"
+    source: "NREL/TP-500-38060 Table 2-2"
+    status: "verified"
+  blade_mass_scaling_factor:
+    value: 1.04536
+    source: "OpenFAST r-test NRELOffshrBsline5MW_Blade.dat (AdjBlMs)"
+    status: "verified"
+  blade_first_mass_moment_root_kg_m:
+    value: 363231.0
+    source: "NREL/TP-500-38060 Table 2-2"
+    status: "verified"
+  blade_second_mass_moment_root_kg_m2:
+    value: 11776047.0
+    source: "NREL/TP-500-38060 Table 2-2"
+    status: "verified"
+  blade_cm_from_root_m:
+    value: 20.475
+    source: "NREL/TP-500-38060 Table 2-2"
+    status: "verified"
+  blade_structural_damping_ratio:
+    value: 0.00477465
+    notes: "0.477465% critical (all modes)"
+    source: "NREL/TP-500-38060 Table 2-2 & ElastoDyn Blade.dat"
+    status: "verified"
+  rotor_mass_kg:
+    value: 110000.0
+    source: "NREL/TP-500-38060 Table 1-1"
+    status: "verified"
+  nacelle_mass_kg:
+    value: 240000.0
+    source: "NREL/TP-500-38060 Table 1-1"
+    status: "verified"
+  tower_mass_kg:
+    value: 347460.0
+    source: "NREL/TP-500-38060 Table 1-1"
+    status: "verified"
+  hub_inertia_kg_m2:
+    value: 115926.0
+    source: "OpenFAST r-test NRELOffshrBsline5MW_Onshore_ElastoDyn.dat (HubIner)"
+    status: "verified"
+  generator_inertia_hss_kg_m2:
+    value: 534.116
+    source: "OpenFAST r-test NRELOffshrBsline5MW_Onshore_ElastoDyn.dat (GenIner)"
+    status: "verified"
+  gearbox_ratio:
+    value: 97.0
+    source: "OpenFAST r-test NRELOffshrBsline5MW_Onshore_ElastoDyn.dat (GBRatio)"
+    status: "verified"
+
+sandia_5mw_blade_structural_ref:
+  ansys_overall_mass_kg:
+    value: 17700.0
+    source: "SAND2013-2569 Table 14 (data/references/SAND2013-2569.pdf)"
+    status: "verified"
+  ansys_second_mass_moment_root_kg_m2:
+    value: 11000000.0
+    source: "SAND2013-2569 Table 14"
+    status: "verified"
+  ansys_cm_from_root_m:
+    value: 19.102
+    source: "SAND2013-2569 Table 14"
+    status: "verified"
+  fixed_root_modal_frequencies_Hz:
+    flap_1: { value: 0.870, source: "SAND2013-2569 Table 15", status: "verified" }
+    edge_1: { value: 1.06, source: "SAND2013-2569 Table 15", status: "verified" }
+    flap_2: { value: 2.68, source: "SAND2013-2569 Table 15", status: "verified" }
+    edge_2: { value: 3.91, source: "SAND2013-2569 Table 15", status: "verified" }
+    flap_3: { value: 5.57, source: "SAND2013-2569 Table 15", status: "verified" }
+    torsion_1: { value: 6.45, source: "SAND2013-2569 Table 15", status: "verified" }
+  bom_mass_breakdown_kg:
+    e_lt_5500_uni_fiber: { value: 2439.0, pct: 13.8, source: "SAND2013-2569 Table 35", status: "verified" }
+    saertex_db_fiber: { value: 2811.0, pct: 15.9, source: "SAND2013-2569 Table 35", status: "verified" }
+    foam_core: { value: 3855.0, pct: 21.8, source: "SAND2013-2569 Table 35", status: "verified" }
+    gelcoat: { value: 29.0, pct: 0.2, source: "SAND2013-2569 Table 35", status: "verified" }
+    total_resin: { value: 5481.0, pct: 31.0, source: "SAND2013-2569 Table 35", status: "verified" }
+    newport_307_carbon_prepreg_incl_resin: { value: 3085.0, pct: 17.4, source: "SAND2013-2569 Table 35", status: "verified" }
+
+composite_laminate_properties:
+  e_glass_ud_elt5500:
+    ply_thickness_m: 0.00047
+    E1_Pa: 41.8e9
+    E2_Pa: 14.0e9
+    G12_Pa: 2.63e9
+    nu12: 0.28
+    density_kg_m3: 1920.0
+    UTS_1_Pa: 972.0e6
+    UCS_1_Pa: 702.0e6
+    source: "SAND2013-2569 Table 5 (citing SAND2011-3779)"
+    status: "verified"
+  e_glass_triax_snl:
+    ply_thickness_m: 0.00094
+    E1_Pa: 27.7e9
+    E2_Pa: 13.65e9
+    G12_Pa: 7.2e9
+    nu12: 0.39
+    density_kg_m3: 1850.0
+    UTS_1_Pa: 700.0e6
+    UCS_1_Pa: null
+    source: "SAND2013-2569 Table 5"
+    status: "verified"
+  e_glass_db_saertex:
+    ply_thickness_m: 0.001
+    E1_Pa: 13.6e9
+    E2_Pa: 13.3e9
+    G12_Pa: 11.8e9
+    nu12: 0.49
+    density_kg_m3: 1780.0
+    UTS_1_Pa: 144.0e6
+    UCS_1_Pa: 213.0e6
+    source: "SAND2013-2569 Table 5"
+    status: "verified"
+  carbon_ud_newport_nb307:
+    ply_thickness_m: 0.00047
+    E1_Pa: 114.5e9
+    E2_Pa: 8.39e9
+    G12_Pa: 5.99e9
+    nu12: 0.27
+    density_kg_m3: 1220.0
+    UTS_1_Pa: 1546.0e6
+    UCS_1_Pa: 1047.0e6
+    notes: "Inverse-CLT calibrated prepreg density 1220 kg/m^3; contrast typical cured CFRP ~1550-1600 kg/m^3"
+    source: "SAND2013-2569 Table 5"
+    status: "verified"
+  carbon_cured_typical_range:
+    density_kg_m3_min: 1500.0
+    density_kg_m3_max: 1600.0
+    raw_pan_fiber_density_kg_m3: 1750.0
+    source: "Materials 2025, 18(16), 3762 Table 2 (PAN fiber); cured range literature estimate"
+    status: "provisional_literature_range"
+  gelcoat:
+    ply_thickness_m: 0.00005
+    E_Pa: 3.44e9
+    G_Pa: 1.38e9
+    nu: 0.30
+    density_kg_m3: 1235.0
+    source: "SAND2013-2569 Table 5"
+    status: "verified"
+  structural_foam_sandia:
+    E_Pa: 256.0e6
+    G_Pa: 22.0e6
+    nu: 0.30
+    density_kg_m3: 200.0
+    source: "SAND2013-2569 Table 5"
+    status: "verified"
+  pvc_foam_divinycell_range:
+    density_kg_m3_min: 60.0
+    density_kg_m3_max: 200.0
+    h160_comp_modulus_Pa: 200.0e6
+    h160_shear_modulus_Pa: 60.0e6
+    h160_shear_strength_Pa: 2.6e6
+    h180_comp_modulus_Pa: 90.0e6
+    h180_shear_modulus_Pa: 27.0e6
+    h180_shear_strength_Pa: 1.15e6
+    h250_comp_modulus_Pa: null
+    notes: "H250 comp modulus printed as 4000 MPa in Polymers 2022 Table 1 (flagged probable typo; verify DIAB datasheet)"
+    source: "Polymers 2022, 14(17), 3522 Table 1"
+    status: "provisional_literature_range"
+  ud_gf_elium_vs_epoxy_comparison:
+    elium_E1_Pa: 45.20e9
+    elium_E2_Pa: 12.63e9
+    elium_G12_Pa: 3.50e9
+    elium_UTS_1_Pa: 770.53e6
+    elium_UTS_2_Pa: 27.70e6
+    epoxy_E1_Pa: 39.00e9
+    epoxy_E2_Pa: 11.90e9
+    epoxy_G12_Pa: 3.67e9
+    epoxy_UTS_1_Pa: 782.00e6
+    epoxy_UTS_2_Pa: 46.50e6
+    source: "Sustainability 2025, 17(5), 2026 Table 2"
+    status: "verified"
+  transverse_and_shear_strengths_tsai_wu:
+    e_glass_YT_Pa: null
+    e_glass_YC_Pa: null
+    e_glass_S12_Pa: null
+    carbon_YT_Pa: null
+    carbon_YC_Pa: null
+    carbon_S12_Pa: null
+    notes: "Populate from campus laminate datasheet / DNV-ST-0376 or SAND2011-3779 full text prior to Phase 2 Tsai-Wu certification"
+    source: "Missing from SAND2013-2569 Table 5 excerpt"
+    status: "provisional_literature_range"
+
+scale_comparison_iea_15mw:
+  blade_length_m:
+    value: 117.0
+    source: "Gaertner et al. (2020) IEA 15-MW TP-5000-75698 (search summary — full text not locally fetched)"
+    status: "provisional_literature_range"
+  rotor_diameter_m:
+    value: 240.0
+    source: "Gaertner et al. (2020) IEA 15-MW TP-5000-75698 (search summary)"
+    status: "provisional_literature_range"
+  blade_mass_kg:
+    value: 65228.0
+    source: "Gaertner et al. (2020) IEA 15-MW TP-5000-75698 (search summary)"
+    status: "provisional_literature_range"
+  rated_rotor_speed_rad_s:
+    value: 0.7916813487
+    notes: "~7.56 rpm"
+    source: "Gaertner et al. (2020) IEA 15-MW TP-5000-75698 (search summary)"
+    status: "provisional_literature_range"
+
+iec_validation_tolerances_context:
+  tip_deflection_pct: 7.0
+  first_two_natural_frequencies_pct: 5.0
+  axial_strain_pct: 10.0
+  notes: "Indicative tolerances vs. IEC 61400-23 full-scale tests referenced by addendum; AeroGrade-DO compares against computational NREL 5-MW/SAND2013 refs"
+  source: "IEC 61400-5:2020/AMD1:2025 (unverified clause text — replace if campus PDF available)"
+  status: "provisional_literature_range"

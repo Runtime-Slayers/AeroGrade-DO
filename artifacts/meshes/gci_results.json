@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "status": "PASS",
+  "solver_backend": "native_ccx",
+  "load_tag": "PHASE1_GCI_TEST_LOAD (provisional homogenized baseline)",
+  "equilibrium_ok": true,
+  "promote_medium_for_doe": true,
+  "grids": {
+    "coarse": {
+      "h_eff_m": 0.54911,
+      "num_elements": 1937,
+      "applied_fy_N": 550000.0,
+      "reaction_fy_N": 550000.0,
+      "equilibrium_error_pct": 0.0,
+      "tip_deflection_y_m": 5.28291,
+      "frequencies_Hz": [
+        0.61407,
+        0.98223,
+        1.87713,
+        3.71982,
+        4.05239,
+        6.69421
+      ],
+      "solve_time_s": 3.79
+    },
+    "medium": {
+      "h_eff_m": 0.4012,
+      "num_elements": 3653,
+      "applied_fy_N": 550000.0,
+      "reaction_fy_N": 550000.0,
+      "equilibrium_error_pct": 0.0,
+      "tip_deflection_y_m": 5.381588,
+      "frequencies_Hz": [
+        0.6073,
+        0.95986,
+        1.86131,
+        3.69751,
+        4.04482,
+        6.71263
+      ],
+      "solve_time_s": 6.59
+    },
+    "fine": {
+      "h_eff_m": 0.27489,
+      "num_elements": 7773,
+      "applied_fy_N": 550000.0,
+      "reaction_fy_N": 550000.0,
+      "equilibrium_error_pct": 0.0,
+      "tip_deflection_y_m": 5.418283,
+      "frequencies_Hz": [
+        0.60477,
+        0.94704,
+        1.84765,
+        3.67771,
+        4.03488,
+        6.694
+      ],
+      "solve_time_s": 13.91
+    }
+  },
+  "gci_tip_deflection": {
+    "r21": 1.45949,
+    "r32": 1.36867,
+    "p": 3.46029,
+    "phi_ext": 5.4318744,
+    "e_a21_pct": 0.6772,
+    "gci_fine_pct": 0.3136,
+    "gci_medium_pct": 1.168,
+    "asymptotic_ratio": 1.00682,
+    "convergence_type": "monotonic"
+  },
+  "gci_freq1_flap": {
+    "r21": 1.45949,
+    "r32": 1.36867,
+    "p": 3.44549,
+    "phi_ext": 0.6038257,
+    "e_a21_pct": 0.4183,
+    "gci_fine_pct": 0.1952,
+    "gci_medium_pct": 0.7151,
+    "asymptotic_ratio": 0.99583,
+    "convergence_type": "monotonic"
+  }
+}

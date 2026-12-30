@@ -1,0 +1,15 @@
+{
+  "id": "saranboddu/aerograde-do-dual-operator-t4x2",
+  "title": "AeroGrade DO Dual Operator T4x2",
+  "code_file": "aerograde_train_t4x2.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": ["saranboddu/aerograde-do-nrel5mw-pilot"],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

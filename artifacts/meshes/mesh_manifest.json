@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "element_strategy": "conformal_quadratic_shell_S6",
+  "r21_med_over_fine": 1.4595,
+  "r32_coarse_over_med": 1.3687,
+  "grids": {
+    "coarse": {
+      "level": "coarse",
+      "msh_path": "artifacts/meshes/blade_coarse.msh",
+      "inp_path": "artifacts/meshes/blade_coarse.inp",
+      "msh_sha256": "ec66e228ce4362379f1bfb55ad515c71f59fbf0f7b923cd5116dd1b8b412abad",
+      "inp_sha256": "347705097c89108d3b8c07d4ebeed61888f37ca5026016cffbce26a60c1a3a47",
+      "num_nodes": 3757,
+      "num_elements": 1937,
+      "total_area_m2": 584.057,
+      "h_eff_m": 0.54911,
+      "num_elsets": 18,
+      "root_nset_count": 28,
+      "tip_nset_count": 24
+    },
+    "medium": {
+      "level": "medium",
+      "msh_path": "artifacts/meshes/blade_medium.msh",
+      "inp_path": "artifacts/meshes/blade_medium.inp",
+      "msh_sha256": "834e3d759783e0913843b5dcbcb5340f100d780200f9842e6d0ddb724420033b",
+      "inp_sha256": "d420d2692d7177f9c8cca9d8c1675b41826c018ce1cf48f592b0b43c62ceac63",
+      "num_nodes": 7109,
+      "num_elements": 3653,
+      "total_area_m2": 587.995,
+      "h_eff_m": 0.4012,
+      "num_elsets": 18,
+      "root_nset_count": 28,
+      "tip_nset_count": 24
+    },
+    "fine": {
+      "level": "fine",
+      "msh_path": "artifacts/meshes/blade_fine.msh",
+      "inp_path": "artifacts/meshes/blade_fine.inp",
+      "msh_sha256": "6eb1426dc57e6042a27099eb26698ad04de3505cafc381f3a9b58bd9568f1067",
+      "inp_sha256": "50dc2d6ec3cade483325f806913e7e6a2b53bfc9f77681c6132efe5de91f2d14",
+      "num_nodes": 15195,
+      "num_elements": 7773,
+      "total_area_m2": 587.359,
+      "h_eff_m": 0.27489,
+      "num_elsets": 18,
+      "root_nset_count": 44,
+      "tip_nset_count": 24
+    }
+  }
+}

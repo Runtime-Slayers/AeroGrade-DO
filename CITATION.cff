@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: If you use AeroGrade-DO, please cite this repository.
+title: AeroGrade-DO
+version: 0.1.0
+date-released: 2026-12-30
+license: MIT
+repository-code: https://github.com/Runtime-Slayers/AeroGrade-DO
+authors:
+  - name: Runtime-Slayers / AeroGrade-DO Team

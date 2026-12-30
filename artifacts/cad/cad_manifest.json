@@ -1,0 +1,377 @@
+{
+  "schema_version": "1.0",
+  "cache_key": "70183e416566257e5e88909f648b3df8e65ca71fbc91a51f3949811023307325",
+  "units": "SI (m, m^3)",
+  "blade_length_m": 61.5,
+  "hub_radius_m": 1.5,
+  "rotor_radius_m": 63.0,
+  "rotor_diameter_m": 126.0,
+  "span_check_ok": true,
+  "all_valid": true,
+  "elapsed_s": 5.54,
+  "assemblies": [
+    {
+      "id": "CAD-01",
+      "name": "Aerodynamic Outer Shell Loft (NREL 5-MW, 61.5 m)",
+      "blade_length_m": 61.5,
+      "hub_radius_m": 1.5,
+      "rotor_radius_m": 63.0,
+      "rotor_diameter_m": 126.0,
+      "num_stations": 19,
+      "trailing_edge_min_m": 0.005,
+      "is_valid": true,
+      "volume_m3": 211.45182,
+      "bbox_min_m": [
+        -2.3346,
+        -2.1429,
+        -0.0
+      ],
+      "bbox_max_m": [
+        2.852,
+        2.0222,
+        61.5
+      ],
+      "span_z_m": 61.5,
+      "exports": {
+        "step": {
+          "path": "artifacts/cad/CAD-01_outer_shell.step",
+          "bytes": 3560352,
+          "sha256": "0aea2b1dae7bfbaba4ef77da2a39392b53d6b9ccc189638350893f16ff4de6df"
+        },
+        "brep": {
+          "path": "artifacts/cad/CAD-01_outer_shell.brep",
+          "bytes": 1199795,
+          "sha256": "d55363d99161b54f0e0199e3b492dce6734f4a893cc43c6aac76416a720ed432"
+        },
+        "stl": {
+          "path": "artifacts/cad/CAD-01_outer_shell.stl",
+          "bytes": 155784,
+          "sha256": "464567852bb1a7fe8f2fd09079423b4569fd9fdac548e9e44a04a32a76c64466"
+        },
+        "glb": {
+          "path": "artifacts/cad/CAD-01_outer_shell.glb",
+          "bytes": 57092,
+          "sha256": "665f1656e58bda25119f07cc0592fcd51713986fa140dc50390bccc4da682846"
+        }
+      }
+    },
+    {
+      "id": "CAD-02",
+      "name": "5-Zone Hybrid Spar Caps (Z1-Z5, ramped preview)",
+      "zone_edges_r_R": [
+        0.0,
+        0.15,
+        0.35,
+        0.6,
+        0.85,
+        1.0
+      ],
+      "zone_thickness_m": [
+        0.075,
+        0.0625,
+        0.05,
+        0.0335,
+        0.018
+      ],
+      "zone_carbon_fraction_phi": [
+        0.0,
+        0.2,
+        0.35,
+        0.5,
+        0.5
+      ],
+      "status": "PREVIEW_BASELINE_MIDRANGE",
+      "is_valid": true,
+      "volume_m3": 7.84837,
+      "bbox_min_m": [
+        -1.9427,
+        -2.0942,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.6688,
+        1.9368,
+        61.5
+      ],
+      "span_z_m": 61.5,
+      "exports": {
+        "step": {
+          "path": "artifacts/cad/CAD-02_hybrid_spar_caps.step",
+          "bytes": 2104348,
+          "sha256": "9686578dd698a8dd3395995d5cd34a4a5286460e11e62e2c362f2f6a22a3bf0f"
+        },
+        "brep": {
+          "path": "artifacts/cad/CAD-02_hybrid_spar_caps.brep",
+          "bytes": 709133,
+          "sha256": "b6c9d945cbec3806a6dd27c9b82595766890fb3edc9736929d22847bd77cf4b5"
+        },
+        "stl": {
+          "path": "artifacts/cad/CAD-02_hybrid_spar_caps.stl",
+          "bytes": 78084,
+          "sha256": "ec03588a5330c95d3ef1b6202df384a6617c540294306d3fb6f976e331222bb5"
+        },
+        "glb": {
+          "path": "artifacts/cad/CAD-02_hybrid_spar_caps.glb",
+          "bytes": 28392,
+          "sha256": "6083f71dce838f6a9af2950e817c3d71af76e756d0e85d01e56e9dd1add4f73e"
+        }
+      }
+    },
+    {
+      "id": "CAD-03",
+      "name": "Internal Shear Webs (LE/TE) & Graded Foam Core Panels",
+      "web_xc": [
+        0.15,
+        0.5
+      ],
+      "core_zone_density_kg_m3": [
+        200.0,
+        160.0,
+        130.0,
+        100.0,
+        60.0
+      ],
+      "status": "PREVIEW_GRADED_CORE",
+      "is_valid": true,
+      "volume_m3": 4.13736,
+      "bbox_min_m": [
+        -1.8319,
+        -1.9578,
+        3.075
+      ],
+      "bbox_max_m": [
+        1.9624,
+        1.9913,
+        58.425
+      ],
+      "span_z_m": 55.35,
+      "exports": {
+        "step": {
+          "path": "artifacts/cad/CAD-03_webs_and_foam_core.step",
+          "bytes": 965662,
+          "sha256": "d7258323642b4fc526b44edcdd74469eeee9c69af2fb795b16318b47eebe2a58"
+        },
+        "brep": {
+          "path": "artifacts/cad/CAD-03_webs_and_foam_core.brep",
+          "bytes": 320923,
+          "sha256": "d9503045e681b357821922b38e0a52035db58d58a16f240027e68fca3bbc3409"
+        },
+        "stl": {
+          "path": "artifacts/cad/CAD-03_webs_and_foam_core.stl",
+          "bytes": 36884,
+          "sha256": "1e25415b3b4bac6004c8f567dea8853b72c4d18597c41bb3c4005013963ecb85"
+        },
+        "glb": {
+          "path": "artifacts/cad/CAD-03_webs_and_foam_core.glb",
+          "bytes": 13524,
+          "sha256": "ff52423dba4946a6bbe71a693bd9c9d95c830d42f35ebf465df2e3747cf8ddd8"
+        }
+      }
+    },
+    {
+      "id": "CAD-04",
+      "name": "Root Transition Flange & Pitch-Bearing Ring",
+      "bolt_count": 64,
+      "bolt_pcd_radius_m": 1.841,
+      "bolt_spec_status": "parameterized_ref (not tabulated in Jonkman 2009)",
+      "is_valid": true,
+      "volume_m3": 1.84457,
+      "bbox_min_m": [
+        -1.911,
+        -1.911,
+        0.0
+      ],
+      "bbox_max_m": [
+        1.911,
+        1.911,
+        1.5
+      ],
+      "span_z_m": 1.5,
+      "exports": {
+        "step": {
+          "path": "artifacts/cad/CAD-04_root_flange_ring.step",
+          "bytes": 271645,
+          "sha256": "099e0a8ff66e0002d0f07c8767168e9a1630108c51fb932805306254173b650a"
+        },
+        "brep": {
+          "path": "artifacts/cad/CAD-04_root_flange_ring.brep",
+          "bytes": 108685,
+          "sha256": "f3a8e0e38b48109f4c4e70d29342f8c0cf8a55cd9f0f5cda19fc76e0d10d24eb"
+        },
+        "stl": {
+          "path": "artifacts/cad/CAD-04_root_flange_ring.stl",
+          "bytes": 412084,
+          "sha256": "3721de0539c1fbdd22826c8f567d7e58b43626b34a024f334ee6ee5e6381ec8d"
+        },
+        "glb": {
+          "path": "artifacts/cad/CAD-04_root_flange_ring.glb",
+          "bytes": 147208,
+          "sha256": "6e217a4cbaf644f9df7aef1678ebd31eb53b174581c69b183f9f8115449019f5"
+        }
+      }
+    },
+    {
+      "id": "CAD-05",
+      "name": "Chordwise CG-Balance Cutaway Slices (20%, 50%, 80% span)",
+      "stations": [
+        {
+          "r_R": 0.2,
+          "z_m": 12.3,
+          "chord_m": 4.6045,
+          "LE_xy_m": [
+            -1.819,
+            -0.4017
+          ],
+          "TE_xy_m": [
+            2.6746,
+            0.5999
+          ],
+          "AC_xy_m": [
+            -0.4972,
+            -0.1882
+          ],
+          "EA_xy_m": [
+            -0.358,
+            -0.0799
+          ],
+          "CG_est_xy_m": [
+            -0.4895,
+            -0.1089
+          ],
+          "CG_note": "Geometric preview estimate; Phase 2 6x6 check replaces with exact laminate CG"
+        },
+        {
+          "r_R": 0.5,
+          "z_m": 30.75,
+          "chord_m": 3.748,
+          "LE_xy_m": [
+            -1.3963,
+            -0.1602
+          ],
+          "TE_xy_m": [
+            2.3263,
+            0.2749
+          ],
+          "AC_xy_m": [
+            -0.4656,
+            -0.0517
+          ],
+          "EA_xy_m": [
+            -0.1873,
+            -0.0119
+          ],
+          "CG_est_xy_m": [
+            -0.2961,
+            -0.0253
+          ],
+          "CG_note": "Geometric preview estimate; Phase 2 6x6 check replaces with exact laminate CG"
+        },
+        {
+          "r_R": 0.8,
+          "z_m": 49.2,
+          "chord_m": 2.641,
+          "LE_xy_m": [
+            -0.9898,
+            -0.0335
+          ],
+          "TE_xy_m": [
+            1.6495,
+            0.0585
+          ],
+          "AC_xy_m": [
+            -0.332,
+            0.0498
+          ],
+          "EA_xy_m": [
+            -0.1335,
+            0.0418
+          ],
+          "CG_est_xy_m": [
+            -0.2106,
+            0.035
+          ],
+          "CG_note": "Geometric preview estimate; Phase 2 6x6 check replaces with exact laminate CG"
+        }
+      ],
+      "is_valid": true,
+      "volume_m3": 2.26877,
+      "bbox_min_m": [
+        -1.8371,
+        -1.0776,
+        12.15
+      ],
+      "bbox_max_m": [
+        2.6934,
+        0.7542,
+        49.35
+      ],
+      "span_z_m": 37.2,
+      "exports": {
+        "step": {
+          "path": "artifacts/cad/CAD-05_cg_balance_cutaways.step",
+          "bytes": 814136,
+          "sha256": "425dc791b5316b9de9925d8a21b2aec3aba506ed60647591f95904c21b5613bf"
+        },
+        "brep": {
+          "path": "artifacts/cad/CAD-05_cg_balance_cutaways.brep",
+          "bytes": 254329,
+          "sha256": "d59ccc9f5a8f2840cc34559d2a81818d3f7fc559f9560ac6c6f2d345e3620d3d"
+        },
+        "stl": {
+          "path": "artifacts/cad/CAD-05_cg_balance_cutaways.stl",
+          "bytes": 37284,
+          "sha256": "99425dbde0b4845c7035945bcf5a2d0ae5cda73edc4d5143d0fffbffad8435f9"
+        },
+        "glb": {
+          "path": "artifacts/cad/CAD-05_cg_balance_cutaways.glb",
+          "bytes": 14536,
+          "sha256": "b6b5ec3aeadf11442c199eb9ba5edd95598170945b8e4d0a1bee3ab717ee9982"
+        }
+      }
+    },
+    {
+      "id": "CAD-06",
+      "name": "Baseline vs. Illustrative Graded Blade Comparison",
+      "tag": "PREVIEW_ONLY_PRE_OPT",
+      "offset_m": {
+        "baseline_x": -6.0,
+        "graded_x": 6.0
+      },
+      "is_valid": true,
+      "volume_m3": 430.752,
+      "bbox_min_m": [
+        -8.3346,
+        -2.1429,
+        -0.0
+      ],
+      "bbox_max_m": [
+        8.852,
+        2.0222,
+        61.5
+      ],
+      "span_z_m": 61.5,
+      "exports": {
+        "step": {
+          "path": "artifacts/cad/CAD-06_baseline_vs_graded_preview.step",
+          "bytes": 9388722,
+          "sha256": "ea37f1734b0d036d191c8de28743a0a22eb05f5ebf0d6ac2253689bbf4e127f2"
+        },
+        "brep": {
+          "path": "artifacts/cad/CAD-06_baseline_vs_graded_preview.brep",
+          "bytes": 1920352,
+          "sha256": "0ba65473d39302d2cb8294eec10941b66de097ccc9ec79f80c9176a32165c8a5"
+        },
+        "stl": {
+          "path": "artifacts/cad/CAD-06_baseline_vs_graded_preview.stl",
+          "bytes": 389484,
+          "sha256": "131f80f1116999a7f5a8e0a2992d3d969a80f5a0215671833421d06b46f8bca0"
+        },
+        "glb": {
+          "path": "artifacts/cad/CAD-06_baseline_vs_graded_preview.glb",
+          "bytes": 140588,
+          "sha256": "434e650c1481568cf8cca33c60a6a7c81c3f9525d616977e3df090f1b466b01c"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "mode": "full_kaggle_gpu",
+  "device": "cuda",
+  "gpu_count": 2,
+  "seeds": [
+    42,
+    101,
+    202,
+    303,
+    404
+  ],
+  "epochs": 450,
+  "pod_modes": 4,
+  "pod_energy_captured": 0.999995,
+  "pod_oob_l4_rel_err": 0.00474,
+  "blackbox_baselines": {
+    "ridge": {
+      "in_dist": {
+        "rmse": 0.18063,
+        "mae": 0.1334,
+        "r2": 0.92636
+      },
+      "l4_ood": {
+        "rmse": 0.27222,
+        "mae": 0.22797,
+        "r2": 0.40191
+      },
+      "zero_load_violation_m": 0.30542
+    },
+    "random_forest": {
+      "in_dist": {
+        "rmse": 0.07179,
+        "mae": 0.05169,
+        "r2": 0.98837
+      },
+      "l4_ood": {
+        "rmse": 1.67312,
+        "mae": 1.65055,
+        "r2": -21.59381
+      },
+      "zero_load_violation_m": 1.08099
+    },
+    "xgboost": {
+      "in_dist": {
+        "rmse": 0.0023,
+        "mae": 0.00161,
+        "r2": 0.99999
+      },
+      "l4_ood": {
+        "rmse": 2.34673,
+        "mae": 2.32987,
+        "r2": -43.44931
+      },
+      "zero_load_violation_m": 1.38203
+    }
+  },
+  "mlp_multiseed_l4_rmse_mean": 0.76035,
+  "mlp_multiseed_l4_rmse_std": 0.24936,
+  "mlp_zero_load_violation_m": 0.5272,
+  "dual_operator_multiseed_l4_rmse_mean": 0.46583,
+  "dual_operator_multiseed_l4_rmse_std": 0.34959,
+  "dual_operator_zero_load_max_err": 0.0,
+  "dual_operator_symmetry_max_err": 0.0,
+  "dual_operator_min_K_eig": 0.167789,
+  "dual_operator_min_M_eig": 0.197124,
+  "dual_operator_max_cond_K": 288.99,
+  "wilcoxon_p_do_vs_mlp": 0.0625,
+  "latency_p50_ms": 0.8156,
+  "latency_p95_ms": 0.96,
+  "latency_p99_ms": 17.028,
+  "latency_sla_under_5ms": true,
+  "ood_linearity_max_err": {
+    "0.50x": 0.0,
+    "1.00x": 0.0,
+    "1.25x": 0.0,
+    "1.50x": 0.0,
+    "2.00x": 0.0
+  }
+}
